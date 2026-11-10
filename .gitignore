@@ -41,6 +41,21 @@ sysinfo.txt
 *.unitypackage
 *.symbols.zip
 
+# Source archives of downloaded asset packs (Unity never imports these)
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# DCC / image-editor backup and working files
+*.blend1
+*.blend2
+*.max
+*.mb.bak
+*.psb
+*~
+
 # Gradle / Android export leftovers
 /.gradle/
 /gradle/
@@ -94,6 +109,21 @@ Desktop.ini
 *.log
 /[Cc]overage/
 /[Tt]est[Rr]esults/
+
+# ===========================================================================
+# Heavy third-party content kept out of the repo.
+# BrokenVector's demo scenes are a pack showcase (baked lighting, 76 MB) and
+# are not in EditorBuildSettings, so they are excluded. Delete these lines if
+# you ever need the showcase scene on other machines.
+# ===========================================================================
+/Assets/BrokenVector/LowPolyDungeon/Demo Scenes/
+/Assets/BrokenVector/LowPolyDungeon/Demo Scenes.meta
+
+# Uncomment ONLY if nobody else needs these assets - scenes and prefabs that
+# reference them will break for anyone who clones the project.
+#/Assets/BrokenVector/
+#/Assets/Mixamo/
+#/Assets/Samples/
 
 # ===========================================================================
 # Meta XR / Oculus notes
