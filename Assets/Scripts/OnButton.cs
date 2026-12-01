@@ -4,6 +4,6 @@ public class OnButton : MonoBehaviour
 {
     public void OnButtonDown()
     {
-        SceneLoader.instance.LoadScene("GameScene");
+        SceneLoader.instance.LoadScene("SkyBoxScene");
     }
 }
