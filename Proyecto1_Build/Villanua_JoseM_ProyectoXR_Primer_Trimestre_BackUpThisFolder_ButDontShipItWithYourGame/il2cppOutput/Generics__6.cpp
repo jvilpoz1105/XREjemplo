@@ -4657,7 +4657,7 @@ inline void ArraySegment_1__ctor_m6539A6014F57FFE5DE4928D3C44AAE16211C2EBD (Arra
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0 ArraySegment_1_get_Empty_m492BB1A18728F03E673A22D4198009B25E1918D9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4669,12 +4669,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t100260B95B8B92F105CA909454636
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC95F05651886968A498C30FEB4310527325FFC22 ArraySegment_1_GetEnumerator_mF2D903D5674A5B71E84D41926724C020055BDC7D (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4690,8 +4690,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC95F05651886968A498C30FEB43105273
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m9F6F6ACBADCDCD496C298081ABE4C35BDA8A98F6 (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, UnsafeList_1U5BU5D_tA7356AE11535E4817168FD5C6F3D906117E7E91B* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4715,7 +4715,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m9F6F6ACBADCDCD496C298081ABE4C35BDA8
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0>(__this);
 	ArraySegment_1_CopyTo_m9F6F6ACBADCDCD496C298081ABE4C35BDA8A98F6(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m0CCF060A2B930AD483EBDABC701B05260EBEDBDA (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4749,9 +4749,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m0CCF060A2B930AD483EBDABC701B05260EB
 	_returnValue = ArraySegment_1_Equals_m0CCF060A2B930AD483EBDABC701B05260EBEDBDA(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mC578C82B6BE978DD9DB675A5D8E2E901BC5CEF1D (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4799,7 +4799,7 @@ IL2CPP_EXTERN_C  UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mC578C82B6BE978DD9DB675A5D8E2E901BC5CEF1D(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mDD3972E35E947D1AD0B4F80A9647C5A894EA5E29 (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, int32_t ___0_index, UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4845,7 +4845,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mDD3972E35E947D1AD0B4F80A9647C5A894EA5E29(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m0F799D34F84E4759B44E58F6625929B2DAF62C2D (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4887,9 +4887,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m0F799D34F84E4759B44E58F6625929B2DAF62C2D(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m9802770BF45FD0698350229348CFFF0DD082BE11 (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4937,10 +4937,10 @@ IL2CPP_EXTERN_C  UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m9802770BF45FD0698350229348CFFF0DD082BE11(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m17A24639ACB93B7CB38E39484BADD4E39C161748 (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, UnsafeList_1_t654D4A1DC3B0AE23EEBE8B889AD312E67B96BEB8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4966,8 +4966,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m17A24639ACB93B7CB38E39484BADD4E39C161748(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m762C02BC83143F6DE6EA38FE95B0BDCCEE39AAD0 (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4990,7 +4990,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m762C02BC83143F6DE6EA38FE95B0BDCCEE39AAD0(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mBC34AB33ED8EC40C4E3F2FE60191A4CDD1B9304E (ArraySegment_1_t100260B95B8B92F105CA909454636281C3CCC7E0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5013,8 +5013,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mBC34AB33ED8EC40C4E3F2FE60191A4CDD1B9304E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE2CE2E65FE20E4223219927B108FF8E17AB00AEC (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5037,7 +5037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE2CE2E65FE20E4223
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F ArraySegment_1_get_Empty_m202E9C8776635F07EE02A421444467B9099F1677 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5049,12 +5049,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t246E2B1D273DEE64306A59773DC8E3AD7AE21714 ArraySegment_1_GetEnumerator_m789205CB91A973FC47C26CF52D088DCD91FD48B1 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5070,8 +5070,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t246E2B1D273DEE64306A59773DC8E3AD7
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mDD6612BC71D0785F9F3293E825E5AA2600054DB1 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, UnsafeList_1U5BU5D_t46A22EB8C01E94931C7011BA1E9A239A62AEAFC4* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5095,7 +5095,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mDD6612BC71D0785F9F3293E825E5AA26000
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F>(__this);
 	ArraySegment_1_CopyTo_mDD6612BC71D0785F9F3293E825E5AA2600054DB1(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m34264E28EC52D50149040E73FBA388A5F4524A5F (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5129,9 +5129,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m34264E28EC52D50149040E73FBA388A5F45
 	_returnValue = ArraySegment_1_Equals_m34264E28EC52D50149040E73FBA388A5F4524A5F(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mF043D5DC85EC3AA8700B9A07ABC55E4814B577A2 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5179,7 +5179,7 @@ IL2CPP_EXTERN_C  UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mF043D5DC85EC3AA8700B9A07ABC55E4814B577A2(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m3A565B8FF8F9737147A8317537D3EE5D00B8D117 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, int32_t ___0_index, UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5225,7 +5225,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m3A565B8FF8F9737147A8317537D3EE5D00B8D117(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mDAB1BB51CA65955F2180DEB970D7E677CC37F1F0 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5267,9 +5267,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mDAB1BB51CA65955F2180DEB970D7E677CC37F1F0(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mEEA17FAA4ED3696C0A2B19C424B5DEB6127C842F (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5317,10 +5317,10 @@ IL2CPP_EXTERN_C  UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mEEA17FAA4ED3696C0A2B19C424B5DEB6127C842F(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m78C527B67005B339AD26C547B886C5DBEDD6A218 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, UnsafeList_1_tBBA2813E39DF02BCF903DF5387C884420C28F644 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5346,8 +5346,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m78C527B67005B339AD26C547B886C5DBEDD6A218(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m1E527AE0DC4A8A9A2B5F50C40904D9BDC006155C (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5370,7 +5370,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m1E527AE0DC4A8A9A2B5F50C40904D9BDC006155C(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mC00D893C0C4A5B062361798FF9612F5DE3039B84 (ArraySegment_1_t89E60BABBB3514E6143F8D4B02CC0DC664D2F24F* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5393,8 +5393,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mC00D893C0C4A5B062361798FF9612F5DE3039B84(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mB3189AF32C1970B21738E1CA2A726B87DD1D7097 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5417,7 +5417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mB3189AF32C1970B21
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC ArraySegment_1_get_Empty_m751D287EC6CE024E468F3BE0AFE762DC2BFA6237 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5429,12 +5429,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t42B7E0B3140001AC209898FFCCCEA1699C31FFDA ArraySegment_1_GetEnumerator_m23675DEBEF28F59D0C91C93CE4992A19EFF9EAD4 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5450,8 +5450,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t42B7E0B3140001AC209898FFCCCEA1699
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mF864CD3726BA3DEA8903EDE155A1BF62710E6B41 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, ValueTuple_2U5BU5D_t4EB6464F4C4D3D82088F15E93DE4293FD83D0425* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5475,7 +5475,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mF864CD3726BA3DEA8903EDE155A1BF62710
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC>(__this);
 	ArraySegment_1_CopyTo_mF864CD3726BA3DEA8903EDE155A1BF62710E6B41(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mC72F29C60B160581ED560A389DC743466EA0568F (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5509,9 +5509,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mC72F29C60B160581ED560A389DC743466EA
 	_returnValue = ArraySegment_1_Equals_mC72F29C60B160581ED560A389DC743466EA0568F(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5EDF0622E270207756B9232298FE1E6C55C47DA9 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5559,7 +5559,7 @@ IL2CPP_EXTERN_C  ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5EDF0622E270207756B9232298FE1E6C55C47DA9(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m81155297BC211C401AB01617157194F49F9B336B (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, int32_t ___0_index, ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5605,7 +5605,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m81155297BC211C401AB01617157194F49F9B336B(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m5818A32493C33360089C6D098087AC29CC92CFB1 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5647,9 +5647,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m5818A32493C33360089C6D098087AC29CC92CFB1(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m4D9744AB64261BA13FB8D795D19F657FB8C8FCC9 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5697,10 +5697,10 @@ IL2CPP_EXTERN_C  ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m4D9744AB64261BA13FB8D795D19F657FB8C8FCC9(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m2185B727826EA5193B5EB2A5E8BB5CAF22CA63B5 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, ValueTuple_2_tF0041945FE1FEEB3770B95F69A09EAC0A6D2CEAD ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5726,8 +5726,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m2185B727826EA5193B5EB2A5E8BB5CAF22CA63B5(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mB2F65AED7F58C601671DE4341F1D9985D3E842FC (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5750,7 +5750,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mB2F65AED7F58C601671DE4341F1D9985D3E842FC(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m280256B2C1A643BB43D796080A5674F0D4318734 (ArraySegment_1_t295AAAD19FF32536B9924B2D2D38F3ACCA6602BC* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5773,8 +5773,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m280256B2C1A643BB43D796080A5674F0D4318734(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m15C9A0F736B135B4DD94455E7CB0579F4E82AF1A (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5797,7 +5797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m15C9A0F736B135B4D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35 ArraySegment_1_get_Empty_mE78381B2AFE7B61652A48F43DB767CAC497A1635 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5809,12 +5809,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tD569A9AD3B9395C3B38462CBB5099
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9221205B4BBE7C41EFE73775F14E97930C4D09D6 ArraySegment_1_GetEnumerator_m2CA4E56336B7EB94962A6C0A6034CA934C2FA35C (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5830,8 +5830,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9221205B4BBE7C41EFE73775F14E97930
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m6592E063BB901510163B8B4F65BCAA41682C9001 (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, ValueTuple_4U5BU5D_t8CBA38C529FAD8254AEFED53722FAA22D50F99A3* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5855,7 +5855,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m6592E063BB901510163B8B4F65BCAA41682
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35>(__this);
 	ArraySegment_1_CopyTo_m6592E063BB901510163B8B4F65BCAA41682C9001(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m1B2C010DED9714CF814614B1ACDD16083C561EA2 (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5889,9 +5889,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m1B2C010DED9714CF814614B1ACDD16083C5
 	_returnValue = ArraySegment_1_Equals_m1B2C010DED9714CF814614B1ACDD16083C561EA2(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mA7C867D58AF5ECFEAE903A93A0A30439BB0399DB (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5939,7 +5939,7 @@ IL2CPP_EXTERN_C  ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mA7C867D58AF5ECFEAE903A93A0A30439BB0399DB(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mB3061948005FB44BD5D7415ED0233307EED4F71C (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, int32_t ___0_index, ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -5985,7 +5985,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mB3061948005FB44BD5D7415ED0233307EED4F71C(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m5990B26DB5BFB85A66C4D93005A5DFAFF4D6D836 (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6027,9 +6027,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m5990B26DB5BFB85A66C4D93005A5DFAFF4D6D836(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m0B60AA79B9897C4490293DE8B53BA132E0D4D25D (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6077,10 +6077,10 @@ IL2CPP_EXTERN_C  ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m0B60AA79B9897C4490293DE8B53BA132E0D4D25D(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m4DAD848654E5BF852EFF543A6E75E57A24A357AD (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6106,8 +6106,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m4DAD848654E5BF852EFF543A6E75E57A24A357AD(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m91B2B8A5116C776BD94A92CAAD86596B343829BE (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6130,7 +6130,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m91B2B8A5116C776BD94A92CAAD86596B343829BE(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m5D9308985BD971C1C9EB126BB9EC82AA367C29A4 (ArraySegment_1_tD569A9AD3B9395C3B38462CBB509989D06AEFE35* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6153,8 +6153,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m5D9308985BD971C1C9EB126BB9EC82AA367C29A4(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m59781ECB04A56036589629B6FA67DAE07C43B2D0 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6177,7 +6177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m59781ECB04A560365
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982 ArraySegment_1_get_Empty_m1A3691D00E7F8D8556E68C294078FEA3F198B8D9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6189,12 +6189,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E7
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t57C7703C609EEC914BD22094874F39F29A2E86B8 ArraySegment_1_GetEnumerator_m13AF2E242F2462009B1A58BEBA3A77DEF48ACF3A (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6210,8 +6210,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t57C7703C609EEC914BD22094874F39F29
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mE425D2916B87AFD3626C61B3344885D4A505A846 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, AABBU5BU5D_tFDBB6C3994463A4945D6AEC40557F4F7FB39BA61* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6235,7 +6235,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mE425D2916B87AFD3626C61B3344885D4A50
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982>(__this);
 	ArraySegment_1_CopyTo_mE425D2916B87AFD3626C61B3344885D4A505A846(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m24B3D657BCBC52B03C93FA6325EC4366EB5AE185 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6269,9 +6269,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m24B3D657BCBC52B03C93FA6325EC4366EB5
 	_returnValue = ArraySegment_1_Equals_m24B3D657BCBC52B03C93FA6325EC4366EB5AE185(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mF71CB9333E8BFCA04C82C5BE85C12D23B7A0694A (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6319,7 +6319,7 @@ IL2CPP_EXTERN_C  AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ArraySegment_1_S
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mF71CB9333E8BFCA04C82C5BE85C12D23B7A0694A(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mD95C46B477D006D14B33F6049F33B6AE4C3A8065 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, int32_t ___0_index, AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6365,7 +6365,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mD95C46B477D006D14B33F6049F33B6AE4C3A8065(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB78C73F606CFAE56E33AB088DA36EF84DF147E71 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6407,9 +6407,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB78C73F606CFAE56E33AB088DA36EF84DF147E71(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m264CEFEA31F6128FCDFDD9B690E0EE5D47866CBA (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6457,10 +6457,10 @@ IL2CPP_EXTERN_C  AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ArraySegment_1_S
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m264CEFEA31F6128FCDFDD9B690E0EE5D47866CBA(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m64DDF3263D965EED53D38BB2ACE5E1FD7B099759 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6486,8 +6486,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m64DDF3263D965EED53D38BB2ACE5E1FD7B099759(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m59BE1804F4C8A1C6570C52D315FE0F6F39F42004 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6510,7 +6510,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m59BE1804F4C8A1C6570C52D315FE0F6F39F42004(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m22A3A933159DBAF5DA3F8D2A532DF15EA14BA420 (ArraySegment_1_t5C8D4A9740A3944147CBB7F0CC8E77CB886AD982* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6533,8 +6533,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m22A3A933159DBAF5DA3F8D2A532DF15EA14BA420(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mD8B645DBE1097DA5121D35CD1B4057FCD436CB8F (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6557,7 +6557,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mD8B645DBE1097DA51
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D ArraySegment_1_get_Empty_m70124B6D379768D0A46111202D82EBECC21F5AD3 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6569,12 +6569,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t84006D897194E7E365577ADA483DE
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t90DCF64FE5594752A0711208062DC5C2AAD4697D ArraySegment_1_GetEnumerator_m8BDFA6B892364F5CC3D80B25AF304A92DA12B9FA (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6590,8 +6590,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t90DCF64FE5594752A0711208062DC5C2A
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m06D18DD96A124B746EC489115D899D23B2FA1ECE (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, ATGMeshInfoU5BU5D_tEA25ABAF8CAF15CC88901DD4F41D1CE7FF0BE05F* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6615,7 +6615,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m06D18DD96A124B746EC489115D899D23B2F
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D>(__this);
 	ArraySegment_1_CopyTo_m06D18DD96A124B746EC489115D899D23B2FA1ECE(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m84A2DAFA6AC76190CB11477D96F4D5A02BEFD50B (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6649,9 +6649,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m84A2DAFA6AC76190CB11477D96F4D5A02BE
 	_returnValue = ArraySegment_1_Equals_m84A2DAFA6AC76190CB11477D96F4D5A02BEFD50B(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9E9DB82EF27500B367277837C15E7806C999AA35 (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6699,7 +6699,7 @@ IL2CPP_EXTERN_C  ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9E9DB82EF27500B367277837C15E7806C999AA35(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mAB8A47CB41B0D1A0C08FC94EADAAFC767D2B13AE (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, int32_t ___0_index, ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6745,7 +6745,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mAB8A47CB41B0D1A0C08FC94EADAAFC767D2B13AE(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m4585116A80D657AA7E3C517E5D2536813202A480 (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6787,9 +6787,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m4585116A80D657AA7E3C517E5D2536813202A480(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m087FC27FDF731C91FA29E62039B4AAFBECB672D2 (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6837,10 +6837,10 @@ IL2CPP_EXTERN_C  ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m087FC27FDF731C91FA29E62039B4AAFBECB672D2(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mA2C5DAF9AB6BD5BCD1ADA25D67B7C046BC9C59F4 (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, ATGMeshInfo_t92E7F6713ADB43FC6EB49CEEC1DF4FAFC5C78A9E ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6866,8 +6866,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mA2C5DAF9AB6BD5BCD1ADA25D67B7C046BC9C59F4(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0C473782F377D8CAD9DD2B3253672876D5F5EA3E (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6890,7 +6890,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0C473782F377D8CAD9DD2B3253672876D5F5EA3E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m5430118CCA8C351369409CA2B4472BFA6C940F7B (ArraySegment_1_t84006D897194E7E365577ADA483DE6227D9A418D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6913,8 +6913,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m5430118CCA8C351369409CA2B4472BFA6C940F7B(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mDC0EF194C4BDF30ADE6892D5D7664015D6C0FD9D (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6937,7 +6937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mDC0EF194C4BDF30AD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3 ArraySegment_1_get_Empty_mBA89DDD130DB214A27BC6EDFFFE6E8AC15E9E0A9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6949,12 +6949,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t176180481784E44E51006C2142C61
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tF323FEE31D3C9AF13B9C67BE9F31EB4E5B42C7F6 ArraySegment_1_GetEnumerator_m98A444A32E89AAC082D5728B35D525C53470618D (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6970,8 +6970,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tF323FEE31D3C9AF13B9C67BE9F31EB4E5
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m557DD32A9A172F8E88F00FE58235BD56286F7709 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -6995,7 +6995,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m557DD32A9A172F8E88F00FE58235BD56286
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3>(__this);
 	ArraySegment_1_CopyTo_m557DD32A9A172F8E88F00FE58235BD56286F7709(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m7B6B77A1588E187E700E485971133ECD40922903 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7029,9 +7029,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m7B6B77A1588E187E700E485971133ECD409
 	_returnValue = ArraySegment_1_Equals_m7B6B77A1588E187E700E485971133ECD40922903(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mAB746813A8952A8C53C911BF2A8CC99FC86573EE (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7079,7 +7079,7 @@ IL2CPP_EXTERN_C  AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E 
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mAB746813A8952A8C53C911BF2A8CC99FC86573EE(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m0C672476A820EEF873CC33596F55B2E1900772C5 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, int32_t ___0_index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7125,7 +7125,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m0C672476A820EEF873CC33596F55B2E1900772C5(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB9152CFD697357F42364885D3E8115E357047050 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7167,9 +7167,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB9152CFD697357F42364885D3E8115E357047050(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m65C0ACBCBB4B95AB0F727F2A7AADA93D8A37F954 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7217,10 +7217,10 @@ IL2CPP_EXTERN_C  AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E 
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m65C0ACBCBB4B95AB0F727F2A7AADA93D8A37F954(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mE82914AB71BF1B8C69E16BA280EF8703CDD53511 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7246,8 +7246,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mE82914AB71BF1B8C69E16BA280EF8703CDD53511(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m27028824D695C0EB9FB02904293EE871159E202E (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7270,7 +7270,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m27028824D695C0EB9FB02904293EE871159E202E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mC71A9F49F9EA664DC0725D05699F0316F76F62A8 (ArraySegment_1_t176180481784E44E51006C2142C61045A1D645B3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7293,8 +7293,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mC71A9F49F9EA664DC0725D05699F0316F76F62A8(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mEC7429ADCE0CE2BA374CD732ED9BA9102A63B4E9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7317,7 +7317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mEC7429ADCE0CE2BA3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25 ArraySegment_1_get_Empty_m080FDCD2CB07D38708692D8B9B9581FBC6D788E9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7329,12 +7329,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A1
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9BC166ACC023ED552634D4CF281365358A3B1A7B ArraySegment_1_GetEnumerator_m29E37477429E5F9FE515AF363067D0695A540424 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7350,8 +7350,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9BC166ACC023ED552634D4CF281365358
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m27DCD2030547E592AB718D8A6D9351F34A7930AF (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7375,7 +7375,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m27DCD2030547E592AB718D8A6D9351F34A7
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25>(__this);
 	ArraySegment_1_CopyTo_m27DCD2030547E592AB718D8A6D9351F34A7930AF(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mE366CE3E9A2FD5F4B9C6595A27923983B1D530D1 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7409,9 +7409,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mE366CE3E9A2FD5F4B9C6595A27923983B1D
 	_returnValue = ArraySegment_1_Equals_mE366CE3E9A2FD5F4B9C6595A27923983B1D530D1(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mD3CE896137E72F28B0B254E3F770328FB5AF9A97 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7459,7 +7459,7 @@ IL2CPP_EXTERN_C  BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mD3CE896137E72F28B0B254E3F770328FB5AF9A97(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mE944889212B48ED2620A59418C137FA68D9C0971 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, int32_t ___0_index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7505,7 +7505,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mE944889212B48ED2620A59418C137FA68D9C0971(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mF770AFC91842E6EA8105C0A473E43EE00C5A4886 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7547,9 +7547,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mF770AFC91842E6EA8105C0A473E43EE00C5A4886(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m0C176BC3542F9E12213DE0937614CFA9FFCD9EC7 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7597,10 +7597,10 @@ IL2CPP_EXTERN_C  BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m0C176BC3542F9E12213DE0937614CFA9FFCD9EC7(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mEFCD274FF210DEDE06479E2BFAACCF15127201A3 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7626,8 +7626,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mEFCD274FF210DEDE06479E2BFAACCF15127201A3(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0BE82D599EE2E0C7F3CDE75DD15C576CC8BA6D60 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7650,7 +7650,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0BE82D599EE2E0C7F3CDE75DD15C576CC8BA6D60(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA4F9138EBF2791BAEDC1511F0B998FC57092B7D7 (ArraySegment_1_t6FEA01BACF9B753FFDD23B464E5A190FF252FB25* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7673,8 +7673,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA4F9138EBF2791BAEDC1511F0B998FC57092B7D7(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m6269A520F9DFD2151BD0DFC4A052A560CC3DD5F9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7697,7 +7697,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m6269A520F9DFD2151
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE ArraySegment_1_get_Empty_mDF2BC7665646BF196C18138DD491D30948609D6F (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7709,12 +7709,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79E
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t637DDB828016FFB6F7C717D420F66AD3C88F5170 ArraySegment_1_GetEnumerator_m72D00B61F2C454B686088A39A44C453C1BCBB1D3 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7730,8 +7730,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t637DDB828016FFB6F7C717D420F66AD3C
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m6C70A619372E060C942FE1F479607131D317B119 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7755,7 +7755,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m6C70A619372E060C942FE1F479607131D31
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE>(__this);
 	ArraySegment_1_CopyTo_m6C70A619372E060C942FE1F479607131D317B119(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m733C534499C1D30AB229FACBD653CF851B2EDA17 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7789,9 +7789,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m733C534499C1D30AB229FACBD653CF851B2
 	_returnValue = ArraySegment_1_Equals_m733C534499C1D30AB229FACBD653CF851B2EDA17(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m2C6BEB5F2693E5224AF1F0B3CDCFCCA6A5BA2FB9 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7839,7 +7839,7 @@ IL2CPP_EXTERN_C  BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ArraySegment_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m2C6BEB5F2693E5224AF1F0B3CDCFCCA6A5BA2FB9(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m8E6C77C695EF930F00C6DD895088B99017782227 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, int32_t ___0_index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7885,7 +7885,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m8E6C77C695EF930F00C6DD895088B99017782227(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mFA956F75FE0288474EF13BBC99D9C0B4F8774E0B (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7927,9 +7927,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mFA956F75FE0288474EF13BBC99D9C0B4F8774E0B(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m88A8A357DC7411E616D4B034CAF493C1A14A18F2 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -7977,10 +7977,10 @@ IL2CPP_EXTERN_C  BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ArraySegment_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m88A8A357DC7411E616D4B034CAF493C1A14A18F2(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m689024FBDE78466C02BCB1ADDF9F929EDE7A4D60 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8006,8 +8006,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m689024FBDE78466C02BCB1ADDF9F929EDE7A4D60(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mD6331CC67BD792BEDD14B2B66FFF863ECB14F24E (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8030,7 +8030,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mD6331CC67BD792BEDD14B2B66FFF863ECB14F24E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m644388770CB00E22D05A5C894AB793552CA64C09 (ArraySegment_1_tF21DD715548F2EFC067DC9A6AE79EA2A104FC3EE* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8053,8 +8053,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m644388770CB00E22D05A5C894AB793552CA64C09(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m0534D6F4ED1E2FC16C379A7BA07186FFF3DBCAB8 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8077,7 +8077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m0534D6F4ED1E2FC16
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992 ArraySegment_1_get_Empty_mBE1C0340B38F2B10E7354D837E63EE47BADED288 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8089,12 +8089,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t6628B0DB04B25ED8F654356F8E256
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t25A003E420E9E4B7DBA10138C5523406896EBBFC ArraySegment_1_GetEnumerator_m6C90AE77685D9F1545BFA23D4A0D5C5B6B9FB9AD (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8110,8 +8110,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t25A003E420E9E4B7DBA10138C55234068
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m527487FE636F6F76D527E60AA4148F2A69FEB9B0 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, BatchMeshIDU5BU5D_t20B2C8DB5375176C55F0A9ED0976B4FAC866FB0E* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8135,7 +8135,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m527487FE636F6F76D527E60AA4148F2A69F
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992>(__this);
 	ArraySegment_1_CopyTo_m527487FE636F6F76D527E60AA4148F2A69FEB9B0(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mE32BC74FF1F047486E743034ED2E4C3ED5B57CC3 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8169,9 +8169,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mE32BC74FF1F047486E743034ED2E4C3ED5B
 	_returnValue = ArraySegment_1_Equals_mE32BC74FF1F047486E743034ED2E4C3ED5B57CC3(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m2C8F9D3187EC7CF34E41CD14B634CCA87873A468 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8219,7 +8219,7 @@ IL2CPP_EXTERN_C  BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m2C8F9D3187EC7CF34E41CD14B634CCA87873A468(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mD2AC49CFDB364106FC7F06C0C8E4EB88ED99F1D2 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, int32_t ___0_index, BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8265,7 +8265,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mD2AC49CFDB364106FC7F06C0C8E4EB88ED99F1D2(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m1CD00BE60E912EE4152D878F5D26018EB8D09753 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8307,9 +8307,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m1CD00BE60E912EE4152D878F5D26018EB8D09753(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m22A8417AC51EC4EFB98E616F9591DFBAA5E3A9E9 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8357,10 +8357,10 @@ IL2CPP_EXTERN_C  BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m22A8417AC51EC4EFB98E616F9591DFBAA5E3A9E9(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mB1828AAA7132BFB917F77D107F79E6293D60F4B9 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8386,8 +8386,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mB1828AAA7132BFB917F77D107F79E6293D60F4B9(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBC1F64D487A687EA6E457AE699BB4115DFDFDEE9 (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8410,7 +8410,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBC1F64D487A687EA6E457AE699BB4115DFDFDEE9(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mF235F0A112162BFD73A9C4539B748F95079221BC (ArraySegment_1_t6628B0DB04B25ED8F654356F8E256A2434AAD992* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8433,8 +8433,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mF235F0A112162BFD73A9C4539B748F95079221BC(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m7614067431B4FDA9B42E50BA594A5818DDBE98F1 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8457,7 +8457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m7614067431B4FDA9B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17 ArraySegment_1_get_Empty_m5362206817C560FEE74F858422E2E59C2643FC8F (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8469,12 +8469,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA3BD3771211166081641214E7FB99B38024D7C03 ArraySegment_1_GetEnumerator_m496BF44427388A2B46357068D296354B3A157C12 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8490,8 +8490,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA3BD3771211166081641214E7FB99B380
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m5C6D22F737743ACB3A173AFC3D151FD80B1EF1DB (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, BoneWeightU5BU5D_t76F390D8CBA0ADCB87EB98B135C8886857DFE651* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8515,7 +8515,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m5C6D22F737743ACB3A173AFC3D151FD80B1
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17>(__this);
 	ArraySegment_1_CopyTo_m5C6D22F737743ACB3A173AFC3D151FD80B1EF1DB(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m339AD95B5DE039548D15ED568E906B0F257842B3 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8549,9 +8549,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m339AD95B5DE039548D15ED568E906B0F257
 	_returnValue = ArraySegment_1_Equals_m339AD95B5DE039548D15ED568E906B0F257842B3(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m4FFCC201CE92B757D6ED606A000BEBF9A279BF08 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8599,7 +8599,7 @@ IL2CPP_EXTERN_C  BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ArraySegme
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m4FFCC201CE92B757D6ED606A000BEBF9A279BF08(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m08FF6F462CD66D43E22074C7C229670B55671A04 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, int32_t ___0_index, BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8645,7 +8645,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m08FF6F462CD66D43E22074C7C229670B55671A04(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD14DA135CFA5C008F8077F2AC4F6EA6C3B3C8661 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8687,9 +8687,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD14DA135CFA5C008F8077F2AC4F6EA6C3B3C8661(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m7CA6D1ACC0A1ED6A1ED6B2BAA9DE55FD7B0909E6 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8737,10 +8737,10 @@ IL2CPP_EXTERN_C  BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ArraySegme
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m7CA6D1ACC0A1ED6A1ED6B2BAA9DE55FD7B0909E6(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m36C0EEDA68AD0511CB6566ACE2B2579705C7A9BA (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8766,8 +8766,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m36C0EEDA68AD0511CB6566ACE2B2579705C7A9BA(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m34369B7DE39D3E9C054E3D00D91CD02D18D84568 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8790,7 +8790,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m34369B7DE39D3E9C054E3D00D91CD02D18D84568(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m839DAB158A84923AABE2B779C2E19A59CE9C1076 (ArraySegment_1_t30382A92A8A3B0B7CD27113FC9F95B99324CBF17* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8813,8 +8813,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m839DAB158A84923AABE2B779C2E19A59CE9C1076(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m4D451D6DDD6C5CFF14D4E769D26BD0CE9483C7FB (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8837,7 +8837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m4D451D6DDD6C5CFF1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6 ArraySegment_1_get_Empty_mD7108B981C716E26F13A9062E6201A00027BCFCD (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8849,12 +8849,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t3EB89CB725BD4735347EB6295DF623EE50459B79 ArraySegment_1_GetEnumerator_m1DFE9DED9F17CD152CD4752E21500FD12FCD9087 (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8870,8 +8870,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t3EB89CB725BD4735347EB6295DF623EE5
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m68C4D95E85708EB6DE5FC663993B4A306CDF420E (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, BoneWeight1U5BU5D_tA593D56AF4EFDC8F0A111AB93855A1720B4C1B55* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8895,7 +8895,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m68C4D95E85708EB6DE5FC663993B4A306CD
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6>(__this);
 	ArraySegment_1_CopyTo_m68C4D95E85708EB6DE5FC663993B4A306CDF420E(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m2BB1E01B00E298E00DC6A1BA7B49D5F798817F0D (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8929,9 +8929,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m2BB1E01B00E298E00DC6A1BA7B49D5F7988
 	_returnValue = ArraySegment_1_Equals_m2BB1E01B00E298E00DC6A1BA7B49D5F798817F0D(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m657730AA8AA3B91162BFCE1B91AB436E666127F3 (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -8979,7 +8979,7 @@ IL2CPP_EXTERN_C  BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m657730AA8AA3B91162BFCE1B91AB436E666127F3(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mB9824CB59B769E115A11EC1D8F0528568D2B2E8D (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, int32_t ___0_index, BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9025,7 +9025,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mB9824CB59B769E115A11EC1D8F0528568D2B2E8D(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m84FDE732DD43E37B27EAED5B68930FA9565F8034 (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9067,9 +9067,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m84FDE732DD43E37B27EAED5B68930FA9565F8034(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m65CFEFF43EDEA4A27C307AA331F109CD25D2E749 (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9117,10 +9117,10 @@ IL2CPP_EXTERN_C  BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m65CFEFF43EDEA4A27C307AA331F109CD25D2E749(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m902E5EFB075E33F0D561EA178D8224C50F82B3D4 (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, BoneWeight1_t7649BFE1ACB15FE000C995A416EFF9F32C5EA55F ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9146,8 +9146,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m902E5EFB075E33F0D561EA178D8224C50F82B3D4(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m8A81C18CD3A412C29B85121C85516339D90CB8DD (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9170,7 +9170,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m8A81C18CD3A412C29B85121C85516339D90CB8DD(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA18DF8A9D98CED72C2AC01417205C90E66C0DA18 (ArraySegment_1_tDE0D8803037467A2A36DB3CEEADD3665FA67E4C6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9193,8 +9193,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA18DF8A9D98CED72C2AC01417205C90E66C0DA18(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m85B277604C5DD22B564B78935862F493B7216258 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9217,7 +9217,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m85B277604C5DD22B5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91 ArraySegment_1_get_Empty_m7458283C56BA0BD94ADA36F8A7C45044D69C53FE (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9229,12 +9229,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t62E688D9CCA2C229A83BD008A0092
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tDCCE9859BC43CCFB328FC83341879A69E53E878B ArraySegment_1_GetEnumerator_m9265BBC5ADDF47CABFDC45B74EEE7291BB9F3D00 (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9250,8 +9250,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tDCCE9859BC43CCFB328FC83341879A69E
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m8AD07CD9B26C4511B303C465EE42BF35DB345B45 (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9275,7 +9275,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m8AD07CD9B26C4511B303C465EE42BF35DB3
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91>(__this);
 	ArraySegment_1_CopyTo_m8AD07CD9B26C4511B303C465EE42BF35DB345B45(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m898341B88E6EA45184D2A73CC970984D2868451B (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9309,9 +9309,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m898341B88E6EA45184D2A73CC970984D286
 	_returnValue = ArraySegment_1_Equals_m898341B88E6EA45184D2A73CC970984D2868451B(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFF684D4DE73ABD71AFC8645BE858229A9921FC53 (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9359,7 +9359,7 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFF684D4DE73ABD71AFC8645BE858229A9921FC53(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m186D480C9F4E54FBF422488EFE44DDECA3C228FA (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, int32_t ___0_index, bool ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9405,7 +9405,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m186D480C9F4E54FBF422488EFE44DDECA3C228FA(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m5A22D6DD3E9F5CB58BE1BD5098E829052DD069E2 (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, bool ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9447,9 +9447,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m5A22D6DD3E9F5CB58BE1BD5098E829052DD069E2(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m6BDB6EF293CB1650CD21D8F85BA975F098E344EA (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9497,10 +9497,10 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_IReadOnlyListU3C
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m6BDB6EF293CB1650CD21D8F85BA975F098E344EA(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m1CA9F038236EB15031D0B58463B27D77155A4448 (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, bool ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9526,8 +9526,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m1CA9F038236EB15031D0B58463B27D77155A4448(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m790B477975392F89288B0DCB3A97D7AA88616069 (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9550,7 +9550,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m790B477975392F89288B0DCB3A97D7AA88616069(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m75997049A3FCF283B7D70A8A4EF06EB9AAEA127F (ArraySegment_1_t62E688D9CCA2C229A83BD008A0092FE250FBEF91* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9573,8 +9573,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m75997049A3FCF283B7D70A8A4EF06EB9AAEA127F(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE13045F36C896744C9792AEA74284E1E0CAA0632 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9597,7 +9597,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE13045F36C896744C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA ArraySegment_1_get_Empty_m7CBF71B05B7994A1F879F41559DE413BED0D41FE (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9609,12 +9609,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t0942E9FF75BAFBDEA72D846CF7F1F17C9F08230E ArraySegment_1_GetEnumerator_m1386905260BCDE912D5CBE1F1E35F3161D68DDFE (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9630,8 +9630,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t0942E9FF75BAFBDEA72D846CF7F1F17C9
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mA47CE95A397DA9747D1FA5C5929DA218A41CE456 (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, BoundingSphereU5BU5D_tD7485B1D5D5A0EE26537B093423FC3AC149BEA47* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9655,7 +9655,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mA47CE95A397DA9747D1FA5C5929DA218A41
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA>(__this);
 	ArraySegment_1_CopyTo_mA47CE95A397DA9747D1FA5C5929DA218A41CE456(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m9BB08FE69DB1F07FEC2C23EA8909A437B47A71C5 (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9689,9 +9689,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m9BB08FE69DB1F07FEC2C23EA8909A437B47
 	_returnValue = ArraySegment_1_Equals_m9BB08FE69DB1F07FEC2C23EA8909A437B47A71C5(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m236067F64F8BFD6EE3D8274BB71E17FD9EE6C2BC (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9739,7 +9739,7 @@ IL2CPP_EXTERN_C  BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ArrayS
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m236067F64F8BFD6EE3D8274BB71E17FD9EE6C2BC(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mE74C1780F45D1F0DE0F31FFB016ECBA31F9A0DDA (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, int32_t ___0_index, BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9785,7 +9785,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mE74C1780F45D1F0DE0F31FFB016ECBA31F9A0DDA(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mBA77C3FC16DF722210A5E0A54B83A7DBFCE3D32B (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9827,9 +9827,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mBA77C3FC16DF722210A5E0A54B83A7DBFCE3D32B(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mC9D87F0AEA7BDA01DCA4A62E9FF10D9AB5CBAA8C (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9877,10 +9877,10 @@ IL2CPP_EXTERN_C  BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ArrayS
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mC9D87F0AEA7BDA01DCA4A62E9FF10D9AB5CBAA8C(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mD13FE10003620A5553F37096C91B8B8EF412598C (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, BoundingSphere_t2DDB3D1711A6920C0ECA9217D3E4E14AFF03C010 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9906,8 +9906,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mD13FE10003620A5553F37096C91B8B8EF412598C(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF6FE06E253EB798B84F9055E7D01796995650C9B (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9930,7 +9930,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF6FE06E253EB798B84F9055E7D01796995650C9B(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m57BEFCB9D29BA9FA1BA56D5D2762A660F51F5C2A (ArraySegment_1_tE4EF6D181E6B75A85B0903DAE7F24C697EB020CA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9953,8 +9953,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m57BEFCB9D29BA9FA1BA56D5D2762A660F51F5C2A(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mA225CC881EAF0AB12C9C06D6D9A374A6490815D6 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9977,7 +9977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mA225CC881EAF0AB12
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518 ArraySegment_1_get_Empty_mD7617E501AA14A2FCED702707A82EE359EBF68CB (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -9989,12 +9989,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE9
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC69C2C553D40CC4EBAAD5321108583DBBB458138 ArraySegment_1_GetEnumerator_mC12DE866ABA7A5A1D113E6943D13CC5B092CEEF4 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10010,8 +10010,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC69C2C553D40CC4EBAAD5321108583DBB
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m9EE58C92DB1EBE1F4908F26177BAC6217A5740E6 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, BoundsU5BU5D_t45563ED55B62FA0536E8117454C56C0CFA5B25F5* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10035,7 +10035,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m9EE58C92DB1EBE1F4908F26177BAC6217A5
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518>(__this);
 	ArraySegment_1_CopyTo_m9EE58C92DB1EBE1F4908F26177BAC6217A5740E6(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mE488D0C57E7B7659CC00D302BF28E6C8407AE1E2 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10069,9 +10069,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mE488D0C57E7B7659CC00D302BF28E6C8407
 	_returnValue = ArraySegment_1_Equals_mE488D0C57E7B7659CC00D302BF28E6C8407AE1E2(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m22D09B6C4C2BE469EC4CF8A4306394AA0F1C5609 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10119,7 +10119,7 @@ IL2CPP_EXTERN_C  Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ArraySegment_1
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m22D09B6C4C2BE469EC4CF8A4306394AA0F1C5609(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m34313E4801114A8B434BDF22C0BFECECA4B46D78 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, int32_t ___0_index, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10165,7 +10165,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m34313E4801114A8B434BDF22C0BFECECA4B46D78(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m09656265C709157D8BC9E6ABC1BEAAFD76051C0A (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10207,9 +10207,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m09656265C709157D8BC9E6ABC1BEAAFD76051C0A(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m16F3F22CA605BDB627CADB29DBD2F37495379A1F (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10257,10 +10257,10 @@ IL2CPP_EXTERN_C  Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ArraySegment_1
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m16F3F22CA605BDB627CADB29DBD2F37495379A1F(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mB1CED828EC8F03A443811337D4278362E665F54C (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10286,8 +10286,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mB1CED828EC8F03A443811337D4278362E665F54C(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0F6CAFB5C0822143DC117492B3D33ADD987E4CF1 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10310,7 +10310,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0F6CAFB5C0822143DC117492B3D33ADD987E4CF1(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m5C6ACCEA800292E1E9A09FD5694834939022AF65 (ArraySegment_1_t9ECA93CA70DD83B2D694E7BF3DFE95615EF95518* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10333,8 +10333,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m5C6ACCEA800292E1E9A09FD5694834939022AF65(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE251C9A9E1C5D0527D738AEB3E228B4412754FFF (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10357,7 +10357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE251C9A9E1C5D0527
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093 ArraySegment_1_get_Empty_mCA55B3AF7DB51D6B732BD9C26C3699427A9977F3 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10369,12 +10369,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t3DC888623B720A071D69279F1FCB9
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tE4187847E43327C605CF1B9CA4C1F761A604EFA4 ArraySegment_1_GetEnumerator_mFBFA4B80690AF5876F581912DA708664F0CFD562 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10390,8 +10390,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tE4187847E43327C605CF1B9CA4C1F761A
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mD2BDF6E45315133EE823EFAFFB5F8919AA8CE8BC (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10415,7 +10415,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mD2BDF6E45315133EE823EFAFFB5F8919AA8
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093>(__this);
 	ArraySegment_1_CopyTo_mD2BDF6E45315133EE823EFAFFB5F8919AA8CE8BC(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m25C8296020D7E6E0B7EF6914CB07629EF0B4727D (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10449,9 +10449,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m25C8296020D7E6E0B7EF6914CB07629EF0B
 	_returnValue = ArraySegment_1_Equals_m25C8296020D7E6E0B7EF6914CB07629EF0B4727D(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m93047294962D3CA889FB95478274FA04AA23F042 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10499,7 +10499,7 @@ IL2CPP_EXTERN_C  uint8_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m93047294962D3CA889FB95478274FA04AA23F042(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m211CC3CBA6F3BEF1BAE548091E2C6549031F7D30 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, int32_t ___0_index, uint8_t ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10545,7 +10545,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m211CC3CBA6F3BEF1BAE548091E2C6549031F7D30(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m1B8569CBA384616F3ABDAC7D42D1ED146EA61BA8 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, uint8_t ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10587,9 +10587,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m1B8569CBA384616F3ABDAC7D42D1ED146EA61BA8(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mEC4C03A1625AB1F9B1FECA37A88D3AD143DF5CA5 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10637,10 +10637,10 @@ IL2CPP_EXTERN_C  uint8_t ArraySegment_1_System_Collections_Generic_IReadOnlyList
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mEC4C03A1625AB1F9B1FECA37A88D3AD143DF5CA5(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m5540E75CDD28684CE5614E46C6447E86A91882FA (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, uint8_t ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10666,8 +10666,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m5540E75CDD28684CE5614E46C6447E86A91882FA(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m4A787DEEEEC5DE5929770973860FEC86B05B6780 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10690,7 +10690,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m4A787DEEEEC5DE5929770973860FEC86B05B6780(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mCA8BE27191965650E564503E2BE40DBC707F84C6 (ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10713,8 +10713,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mCA8BE27191965650E564503E2BE40DBC707F84C6(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m6104BEA6089D230FEC1EEE0A9FCB1A9DE4F53296 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10737,7 +10737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m6104BEA6089D230FE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3 ArraySegment_1_get_Empty_mB804D2B1669160F208D1D8B808A0B63954D68991 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10749,12 +10749,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tDDD55674E187B28FCC74BB431AB681331991D75E ArraySegment_1_GetEnumerator_mF715639E8CB8C3D2B8E39FD79923258ECFDD3928 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10770,8 +10770,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tDDD55674E187B28FCC74BB431AB681331
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m69B59E12317223BCC4814BC113847A5931DADB55 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10795,7 +10795,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m69B59E12317223BCC4814BC113847A5931D
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3>(__this);
 	ArraySegment_1_CopyTo_m69B59E12317223BCC4814BC113847A5931DADB55(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m969228D427656532182AFCFE7AF2550055CD0340 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10829,9 +10829,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m969228D427656532182AFCFE7AF2550055C
 	_returnValue = ArraySegment_1_Equals_m969228D427656532182AFCFE7AF2550055CD0340(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9F74F1EAA122883DE77CF8F349CB4D75F886CFB3 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10879,7 +10879,7 @@ IL2CPP_EXTERN_C  Il2CppChar ArraySegment_1_System_Collections_Generic_IListU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9F74F1EAA122883DE77CF8F349CB4D75F886CFB3(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m45BABB7C3300CFD84D266A8846D579658C9E2949 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, int32_t ___0_index, Il2CppChar ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10925,7 +10925,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m45BABB7C3300CFD84D266A8846D579658C9E2949(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m387FC110BB48EEC542CC2BBC650A2AC72759C5CD (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, Il2CppChar ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -10967,9 +10967,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m387FC110BB48EEC542CC2BBC650A2AC72759C5CD(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m139B61C5039E72500EC903CB075589D486003A98 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11017,10 +11017,10 @@ IL2CPP_EXTERN_C  Il2CppChar ArraySegment_1_System_Collections_Generic_IReadOnlyL
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m139B61C5039E72500EC903CB075589D486003A98(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mBAFCA986D88E2687781FA61FAE1E09E3B0333CE7 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, Il2CppChar ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11046,8 +11046,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mBAFCA986D88E2687781FA61FAE1E09E3B0333CE7(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0DDE8B41C60843029976A2A8EC61C0A4ADF2A7D0 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11070,7 +11070,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0DDE8B41C60843029976A2A8EC61C0A4ADF2A7D0(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2AB3D1C1B3499EB108CA43006FDCC08B9875C5E6 (ArraySegment_1_t0E7B908700EEEA520D2B9E74D248D602CD1B32B3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11093,8 +11093,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2AB3D1C1B3499EB108CA43006FDCC08B9875C5E6(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m67D10A21E1AFCF37332C9F49442D8380B51CE8F0 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11117,7 +11117,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m67D10A21E1AFCF373
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B ArraySegment_1_get_Empty_m76A954551F04C82EBB2D4CC4FC827715769C6609 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11129,12 +11129,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t954010C8BDD4A411C2C7C06ABC141CDBE8FFEC50 ArraySegment_1_GetEnumerator_m7464D0D83242D0F333D1D0F8D54DDDC9D976BC06 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11150,8 +11150,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t954010C8BDD4A411C2C7C06ABC141CDBE
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mCE0689B480FF332CE5C296E118BCD0B1061323AC (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11175,7 +11175,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mCE0689B480FF332CE5C296E118BCD0B1061
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B>(__this);
 	ArraySegment_1_CopyTo_mCE0689B480FF332CE5C296E118BCD0B1061323AC(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mA1BB9BF1C8C1DBB3EBC67B1C8056791D2DF9C971 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11209,9 +11209,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mA1BB9BF1C8C1DBB3EBC67B1C8056791D2DF
 	_returnValue = ArraySegment_1_Equals_mA1BB9BF1C8C1DBB3EBC67B1C8056791D2DF9C971(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5253F1801EF6E57327A20D0B5E4DEE135462579B (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11259,7 +11259,7 @@ IL2CPP_EXTERN_C  Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ArraySegment_1_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5253F1801EF6E57327A20D0B5E4DEE135462579B(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m68476E0927734EC5C0C618E57651FFB1012CF357 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, int32_t ___0_index, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11305,7 +11305,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m68476E0927734EC5C0C618E57651FFB1012CF357(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m825A7DFEE95F67D121E493AB7AA59E2BD0268294 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11347,9 +11347,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m825A7DFEE95F67D121E493AB7AA59E2BD0268294(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mC20F49B9BBEBB502D6F6CA2F362E588BF5BA2C7E (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11397,10 +11397,10 @@ IL2CPP_EXTERN_C  Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ArraySegment_1_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mC20F49B9BBEBB502D6F6CA2F362E588BF5BA2C7E(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mFB9A7A80F9FB01DB08AE98A79E55B7582D330302 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11426,8 +11426,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mFB9A7A80F9FB01DB08AE98A79E55B7582D330302(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mAA0EE8D761577404C356E8F33DC07AF9256DABF7 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11450,7 +11450,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mAA0EE8D761577404C356E8F33DC07AF9256DABF7(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m49C5E31BA3605DD2609F197FBBC2336CBEF27280 (ArraySegment_1_t65B87FA3EC4645A25DB9BD910F6C1D0DFDC0CA8B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11473,8 +11473,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m49C5E31BA3605DD2609F197FBBC2336CBEF27280(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE46A264E9ECF6BD3E3A278FDCDA52E7746C516FE (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11497,7 +11497,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE46A264E9ECF6BD3E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54 ArraySegment_1_get_Empty_mE3A913F53A6FFDAACD7F96997AD44A108818CEA9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11509,12 +11509,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t42772064C39DFD2C37A8A4239B803AA5ACB39281 ArraySegment_1_GetEnumerator_m58824E1208A608629D6CA3533E8D186CAE77016B (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11530,8 +11530,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t42772064C39DFD2C37A8A4239B803AA5A
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mF9543D252A0733E7BE73B3A04A0E7986B0CB9ACA (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11555,7 +11555,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mF9543D252A0733E7BE73B3A04A0E7986B0C
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54>(__this);
 	ArraySegment_1_CopyTo_mF9543D252A0733E7BE73B3A04A0E7986B0CB9ACA(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m63B49866A21684764391AE00A6B9163B2E7B88C5 (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11589,9 +11589,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m63B49866A21684764391AE00A6B9163B2E7
 	_returnValue = ArraySegment_1_Equals_m63B49866A21684764391AE00A6B9163B2E7B88C5(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9835D1B1C5744BE2AE15A2016F3DBE839D025955 (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11639,7 +11639,7 @@ IL2CPP_EXTERN_C  Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ArraySegment_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9835D1B1C5744BE2AE15A2016F3DBE839D025955(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m4467C05548C14FEC45C50F525AF9507172471612 (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, int32_t ___0_index, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11685,7 +11685,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m4467C05548C14FEC45C50F525AF9507172471612(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB267C39CAF284AFB25E936D6C43B7CFB8B883E64 (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11727,9 +11727,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB267C39CAF284AFB25E936D6C43B7CFB8B883E64(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m6339F05F5881A89D3DC0AC0043521D8E19979676 (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11777,10 +11777,10 @@ IL2CPP_EXTERN_C  Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ArraySegment_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m6339F05F5881A89D3DC0AC0043521D8E19979676(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m98EE9B5D47A9DD1887792BE2171139041A70E0AF (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11806,8 +11806,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m98EE9B5D47A9DD1887792BE2171139041A70E0AF(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3E2F8D15D6C49F2DDB5233B42DB907F1E88BFE18 (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11830,7 +11830,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3E2F8D15D6C49F2DDB5233B42DB907F1E88BFE18(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2AF3FC4414369E70AB4EAFE83C80DA2A58908FEE (ArraySegment_1_tB84B8D735F4ECD7B15CCB8AEE46B0BFF62656A54* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11853,8 +11853,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2AF3FC4414369E70AB4EAFE83C80DA2A58908FEE(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mA7A1D35C499F29E8B5F37E62A2C45D86D70E6826 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11877,7 +11877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mA7A1D35C499F29E8B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276 ArraySegment_1_get_Empty_m61E269D7E85F36363DCE786817B4B6B4757676D0 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11889,12 +11889,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t9E97A992A02860A52DAC4020626E8
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1DA0E61E4860FC49E34DC0DEF792D1C06EE2C4CB ArraySegment_1_GetEnumerator_m0C3B8B3CD01B319B08349BB3283DBC2FEB0D3A01 (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11910,8 +11910,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1DA0E61E4860FC49E34DC0DEF792D1C06
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mBBA5612693D0E6036ADED85AC4CFFF114CD50DCE (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, ContactPairHeaderU5BU5D_tB754539003A0C6D67CC58AF905E0ADC94468872A* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11935,7 +11935,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mBBA5612693D0E6036ADED85AC4CFFF114CD
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276>(__this);
 	ArraySegment_1_CopyTo_mBBA5612693D0E6036ADED85AC4CFFF114CD50DCE(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mC67586E3996420F20FF6A856028C488904A6524D (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -11969,9 +11969,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mC67586E3996420F20FF6A856028C488904A
 	_returnValue = ArraySegment_1_Equals_mC67586E3996420F20FF6A856028C488904A6524D(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFA5EC09A2218AA5C8F841EC370F484EC0793B865 (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12019,7 +12019,7 @@ IL2CPP_EXTERN_C  ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B Arr
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFA5EC09A2218AA5C8F841EC370F484EC0793B865(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m3358839B47A73F7F059632DB3854115E2256350F (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, int32_t ___0_index, ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12065,7 +12065,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m3358839B47A73F7F059632DB3854115E2256350F(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD52A6F15AF6022481CEC8EC6F9776B70B879CF38 (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12107,9 +12107,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD52A6F15AF6022481CEC8EC6F9776B70B879CF38(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m81AF273B64E32C077892DB7E0EE21CAC6441F400 (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12157,10 +12157,10 @@ IL2CPP_EXTERN_C  ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B Arr
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m81AF273B64E32C077892DB7E0EE21CAC6441F400(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC8FE561753B827B391289979EE1095753340D08C (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12186,8 +12186,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC8FE561753B827B391289979EE1095753340D08C(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m76278BD285A4FB575B6CB9CAF9349FBC9223786D (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12210,7 +12210,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m76278BD285A4FB575B6CB9CAF9349FBC9223786D(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mDA2887AD2E7CEDACA95FB2D8C17F3FE20870E05B (ArraySegment_1_t9E97A992A02860A52DAC4020626E89264F417276* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12233,8 +12233,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mDA2887AD2E7CEDACA95FB2D8C17F3FE20870E05B(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE6516B26847C18B109BBE8144C0BFE526D42FCEF (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12257,7 +12257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE6516B26847C18B10
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8 ArraySegment_1_get_Empty_mEA549998F8A95B4BEAAB1FAEBE6D6D0116008F83 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12269,12 +12269,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t9CC23F4ED86349B457E71ECE86794
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tB4FA0D5ECC05E389E4B0C2F9622CA03E773C6FBE ArraySegment_1_GetEnumerator_m7895E4DEC754EF4737BA00A99BFAE854684FAF26 (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12290,8 +12290,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tB4FA0D5ECC05E389E4B0C2F9622CA03E7
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mF7EE1142201E7F5DF3CAAA51628BEE2639534C3F (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, ConvertMeshExtrasDataU5BU5D_t1420B76450ADCE1EE0AD98D00A25825A1DA9EE38* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12315,7 +12315,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mF7EE1142201E7F5DF3CAAA51628BEE26395
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8>(__this);
 	ArraySegment_1_CopyTo_mF7EE1142201E7F5DF3CAAA51628BEE2639534C3F(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m6449A3C5383B9ABB2553E42F1311C0A420DFB91F (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12349,9 +12349,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m6449A3C5383B9ABB2553E42F1311C0A420D
 	_returnValue = ArraySegment_1_Equals_m6449A3C5383B9ABB2553E42F1311C0A420DFB91F(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mF5AD6FAD2F28BAA031FF6D76C6CE632044744DC5 (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12399,7 +12399,7 @@ IL2CPP_EXTERN_C  ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mF5AD6FAD2F28BAA031FF6D76C6CE632044744DC5(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m264337E274F6B74967D8F05E3083AC12A52CE589 (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, int32_t ___0_index, ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12445,7 +12445,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m264337E274F6B74967D8F05E3083AC12A52CE589(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mBCC0C8B356BDB777F6F84E7B5C1B0B9EBC9B3F6A (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12487,9 +12487,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mBCC0C8B356BDB777F6F84E7B5C1B0B9EBC9B3F6A(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mBD7A0E9693FE1C327FB4DBB8CB713AEE2EF01BBB (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12537,10 +12537,10 @@ IL2CPP_EXTERN_C  ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mBD7A0E9693FE1C327FB4DBB8CB713AEE2EF01BBB(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m50AB58660F95F98FB28BB472D5DEAFBD4C6D2549 (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, ConvertMeshExtrasData_t1693BAC0EEE403DD216948512B0DAA8C88A05D6C ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12566,8 +12566,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m50AB58660F95F98FB28BB472D5DEAFBD4C6D2549(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m310BF3100670A87DDDD04EBEA876DBCD9C6B5B83 (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12590,7 +12590,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m310BF3100670A87DDDD04EBEA876DBCD9C6B5B83(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mAB2BFF54A58275FD4C17145017D35BD4BFE57222 (ArraySegment_1_t9CC23F4ED86349B457E71ECE867948486AEBBDB8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12613,8 +12613,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mAB2BFF54A58275FD4C17145017D35BD4BFE57222(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mC4819E8D54A1CF78EFBB203BB10A52CA296856D1 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12637,7 +12637,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mC4819E8D54A1CF78E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607 ArraySegment_1_get_Empty_m5DA54614AF8BC303F347F75C412F838FC79D5D94 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12649,12 +12649,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t11A8A4E08C598E4EF6332C055EBD309418EE448D ArraySegment_1_GetEnumerator_m11ED7558E3BB7D798B83671E22C651FFD2F0A17F (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12670,8 +12670,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t11A8A4E08C598E4EF6332C055EBD30941
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m23695C3F1B3DA837ED0F5D9F9EC0CC9A18494378 (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, ConvertMeshJobDataU5BU5D_tB2771774E6E94A75BA5D65C7D84F0B7F3AD6D9E2* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12695,7 +12695,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m23695C3F1B3DA837ED0F5D9F9EC0CC9A184
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607>(__this);
 	ArraySegment_1_CopyTo_m23695C3F1B3DA837ED0F5D9F9EC0CC9A18494378(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m871404A6DB903FE0A4FC9F4E00F34B481D6DEBCD (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12729,9 +12729,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m871404A6DB903FE0A4FC9F4E00F34B481D6
 	_returnValue = ArraySegment_1_Equals_m871404A6DB903FE0A4FC9F4E00F34B481D6DEBCD(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m729605AD54A793799B7DF7686BAC878B3C8E7F85 (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12779,7 +12779,7 @@ IL2CPP_EXTERN_C  ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 Ar
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m729605AD54A793799B7DF7686BAC878B3C8E7F85(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m0B266B2133CC8D10CED089D0FA48A663F4C172DC (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, int32_t ___0_index, ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12825,7 +12825,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m0B266B2133CC8D10CED089D0FA48A663F4C172DC(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mAC2EEA0411C49552F7D54C1DB8CB925C589B9718 (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12867,9 +12867,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mAC2EEA0411C49552F7D54C1DB8CB925C589B9718(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mB998F2327B45FA168B69C3ECB9B53681C8CC069D (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12917,10 +12917,10 @@ IL2CPP_EXTERN_C  ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 Ar
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mB998F2327B45FA168B69C3ECB9B53681C8CC069D(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m331F9B3F41F96D7DA51557219AB4D140CC0BD029 (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12946,8 +12946,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m331F9B3F41F96D7DA51557219AB4D140CC0BD029(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mB06115F7AC0934BAF70D035F00EC65156AA78D0A (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12970,7 +12970,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mB06115F7AC0934BAF70D035F00EC65156AA78D0A(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m05FB952D8F7CC92DDF6B75C08C98C4E1112BAE86 (ArraySegment_1_t68BC7089D6A9D7EC07293D47271B8AEAC9C08607* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -12993,8 +12993,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m05FB952D8F7CC92DDF6B75C08C98C4E1112BAE86(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m9DD7D195FE98877611DA852A638A625431CEA205 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13017,7 +13017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m9DD7D195FE9887761
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3 ArraySegment_1_get_Empty_mA581640736254C28A02666DF3745DD35AD4FD85C (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13029,12 +13029,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t5348300B2EFFA17227877B923E419
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC7D5BA17085E6483742F76AA8CDEC48F51B82FC9 ArraySegment_1_GetEnumerator_m4A0DB25C22386C3583A093EAB47E0F3BCF9DEED0 (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13050,8 +13050,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC7D5BA17085E6483742F76AA8CDEC48F5
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mB0B2170BEE1FE5DFB9C417597DAB22AD461E3A0C (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, CopyMeshJobDataU5BU5D_tE59B1B0057B43C36FA221B4FF0B973D16E978ED5* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13075,7 +13075,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mB0B2170BEE1FE5DFB9C417597DAB22AD461
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3>(__this);
 	ArraySegment_1_CopyTo_mB0B2170BEE1FE5DFB9C417597DAB22AD461E3A0C(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mC145CC1252E937117D8933EA7A9B6F8146835564 (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13109,9 +13109,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mC145CC1252E937117D8933EA7A9B6F81468
 	_returnValue = ArraySegment_1_Equals_mC145CC1252E937117D8933EA7A9B6F8146835564(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mA689D6388B360DE2668CA3371F0D239680DA62BC (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13159,7 +13159,7 @@ IL2CPP_EXTERN_C  CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 Array
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mA689D6388B360DE2668CA3371F0D239680DA62BC(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mDA464D2B43C4DCC569FECD12B69BB8D09179E414 (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, int32_t ___0_index, CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13205,7 +13205,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mDA464D2B43C4DCC569FECD12B69BB8D09179E414(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mAE885B61E00E27DF0BA2974486EDCC384922C558 (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13247,9 +13247,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mAE885B61E00E27DF0BA2974486EDCC384922C558(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m73B02E5A6BBCDC2C037CFE46E9DC71078E5238C1 (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13297,10 +13297,10 @@ IL2CPP_EXTERN_C  CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 Array
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m73B02E5A6BBCDC2C037CFE46E9DC71078E5238C1(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m32C4F2118E8C51ED316FA3869C2710D2FCE99A6D (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13326,8 +13326,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m32C4F2118E8C51ED316FA3869C2710D2FCE99A6D(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mCF5D19AEB9DBCC9A8A5877965C49F26FEEF9CFEB (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13350,7 +13350,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mCF5D19AEB9DBCC9A8A5877965C49F26FEEF9CFEB(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mC90FE73B8CADA270C9926E72E83DCE1AD4053BA6 (ArraySegment_1_t5348300B2EFFA17227877B923E419E7DD6291CD3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13373,8 +13373,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mC90FE73B8CADA270C9926E72E83DCE1AD4053BA6(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mCF17E248D4EFE0B32DC9CBD488087BC52131984C (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13397,7 +13397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mCF17E248D4EFE0B32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD ArraySegment_1_get_Empty_m4A85E16247BF9F655211FF2B338B47AD32A0556D (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13409,12 +13409,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t57D3C958BA48B5800283EFA2FD21AAFE300C902C ArraySegment_1_GetEnumerator_m420F72C1E2F200B5B54CF1A735C6B905E82EE14F (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13430,8 +13430,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t57D3C958BA48B5800283EFA2FD21AAFE3
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mF7C6F69E5AB4DF60C38B3698A66DCFA0F8E5C735 (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, CullingSplitU5BU5D_tE7E4F4841F80A466E7A6149F61460774D8813F61* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13455,7 +13455,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mF7C6F69E5AB4DF60C38B3698A66DCFA0F8E
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD>(__this);
 	ArraySegment_1_CopyTo_mF7C6F69E5AB4DF60C38B3698A66DCFA0F8E5C735(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m16EF8201A063909550CE0F677C60EA6C89EBF00B (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13489,9 +13489,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m16EF8201A063909550CE0F677C60EA6C89E
 	_returnValue = ArraySegment_1_Equals_m16EF8201A063909550CE0F677C60EA6C89EBF00B(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFEA604BDC8200A41455E81307852778AD75D8394 (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13539,7 +13539,7 @@ IL2CPP_EXTERN_C  CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFEA604BDC8200A41455E81307852778AD75D8394(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m919CBED8800101F2399B5FB7B26ACFBE57341C43 (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, int32_t ___0_index, CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13585,7 +13585,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m919CBED8800101F2399B5FB7B26ACFBE57341C43(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m84F607FC84D8EACA3AA67959496E8E74B06718FF (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13627,9 +13627,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m84F607FC84D8EACA3AA67959496E8E74B06718FF(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mB81E8DAE3CC40750441FDDC89F3FB5407BE8E262 (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13677,10 +13677,10 @@ IL2CPP_EXTERN_C  CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mB81E8DAE3CC40750441FDDC89F3FB5407BE8E262(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mCBB9D0AA92510E46E9E02A61B024C2905D05F636 (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13706,8 +13706,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mCBB9D0AA92510E46E9E02A61B024C2905D05F636(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3314124D186CDB653E7BAF8937C3AED6C921D01E (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13730,7 +13730,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3314124D186CDB653E7BAF8937C3AED6C921D01E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m7D6FE1F097240B4FE0B17052844019E2E08B5BED (ArraySegment_1_tEA7AE8CFA3E4656C84C2964390DBD6E0567735BD* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13753,8 +13753,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m7D6FE1F097240B4FE0B17052844019E2E08B5BED(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m4FBDD5578590A32CEBC39842BB0BB51E7BD0C8EF (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13777,7 +13777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m4FBDD5578590A32CE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1 ArraySegment_1_get_Empty_mAB5442A85ED49B22ADFC3B03085D87BAEF06B5F7 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13789,12 +13789,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tBC46F558A0A55A8439229A1E5B985
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t84ECB68EAAA81F270E26B8D63944F7A3AA269F27 ArraySegment_1_GetEnumerator_mCFA1F89C29BB83D223CE4B8B738717A3D62E4913 (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13810,8 +13810,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t84ECB68EAAA81F270E26B8D63944F7A3A
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mE38CA66519179AD389BCFA6799E5246B592602EF (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, DebugOccluderStatsU5BU5D_t937C512BD2EEAE6D6CC992F6F314407CE5DEFF98* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13835,7 +13835,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mE38CA66519179AD389BCFA6799E5246B592
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1>(__this);
 	ArraySegment_1_CopyTo_mE38CA66519179AD389BCFA6799E5246B592602EF(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mA15FC85D43AADA0CBF7024151D7A42B3975C23D6 (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13869,9 +13869,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mA15FC85D43AADA0CBF7024151D7A42B3975
 	_returnValue = ArraySegment_1_Equals_mA15FC85D43AADA0CBF7024151D7A42B3975C23D6(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mE83758D5D8D7D05672883DF96592DF92905414D4 (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13919,7 +13919,7 @@ IL2CPP_EXTERN_C  DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 Ar
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mE83758D5D8D7D05672883DF96592DF92905414D4(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mD6189143D2EA2E2658873532AB8DAA9AFCEC6E3D (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, int32_t ___0_index, DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -13965,7 +13965,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mD6189143D2EA2E2658873532AB8DAA9AFCEC6E3D(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m8CDE24DA489D5C11406B3D495F688162A96E018B (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14007,9 +14007,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m8CDE24DA489D5C11406B3D495F688162A96E018B(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mF45956CDF7C15409432DA44640B8F70822532E29 (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14057,10 +14057,10 @@ IL2CPP_EXTERN_C  DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 Ar
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mF45956CDF7C15409432DA44640B8F70822532E29(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mE598257CB81FA50A14E51E02E71A55CE45AD223A (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, DebugOccluderStats_t7B4C48EC856FCC7FDF2811DF6C222E53DD80AD93 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14086,8 +14086,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mE598257CB81FA50A14E51E02E71A55CE45AD223A(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF7DECC5B481819C3743DC28865195631B3A5261F (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14110,7 +14110,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF7DECC5B481819C3743DC28865195631B3A5261F(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mE995203BF2E6B107C5A186C39974ADCAC772416F (ArraySegment_1_tBC46F558A0A55A8439229A1E5B985287AE50B7A1* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14133,8 +14133,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mE995203BF2E6B107C5A186C39974ADCAC772416F(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mBDDDAD0084AA3612D3EC5EDBCD5E3D36BF919F32 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14157,7 +14157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mBDDDAD0084AA3612D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86 ArraySegment_1_get_Empty_mED1E5415EC38F5A56CE7888D39834E9645E72B92 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14169,12 +14169,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tE928FEFF2D241030C2398A3927D48
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t3E5B899466762F5F619C796B918622870A8A2892 ArraySegment_1_GetEnumerator_mFC35F40CA2166CAD0D3C82CE6A5D7C0B99F33BDA (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14190,8 +14190,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t3E5B899466762F5F619C796B918622870
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m3170F342889141B4FC6856607465FAB3AD731595 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, DecalEntityU5BU5D_t1D037CD8E4271868779A92067C2A24D34442B29E* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14215,7 +14215,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m3170F342889141B4FC6856607465FAB3AD7
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86>(__this);
 	ArraySegment_1_CopyTo_m3170F342889141B4FC6856607465FAB3AD731595(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m59C06385637A99C093DB0D72FC62D30260C458B8 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14249,9 +14249,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m59C06385637A99C093DB0D72FC62D30260C
 	_returnValue = ArraySegment_1_Equals_m59C06385637A99C093DB0D72FC62D30260C458B8(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5A81FDE72299DAC46CEE1008C3F20DA9195A3CF0 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14299,7 +14299,7 @@ IL2CPP_EXTERN_C  DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5A81FDE72299DAC46CEE1008C3F20DA9195A3CF0(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC4D349E7FC09D3D4066332F25944D838BDCD1FA6 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, int32_t ___0_index, DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14345,7 +14345,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC4D349E7FC09D3D4066332F25944D838BDCD1FA6(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m780348FE6DD2AD619DDBB227227E38F22042AB65 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14387,9 +14387,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m780348FE6DD2AD619DDBB227227E38F22042AB65(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mA0A85D4EA5C895A326989570A7736D717C23C204 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14437,10 +14437,10 @@ IL2CPP_EXTERN_C  DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mA0A85D4EA5C895A326989570A7736D717C23C204(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m8F214E4B8CEFAE594A320CE821225881A2AEAC59 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, DecalEntity_t8CAF09C65939503449C4138ADCDC4907196293FD ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14466,8 +14466,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m8F214E4B8CEFAE594A320CE821225881A2AEAC59(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m120963A28C4EBCBEB002F8D8CAEE9E9AC068B155 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14490,7 +14490,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m120963A28C4EBCBEB002F8D8CAEE9E9AC068B155(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA511863DE58D929BFC62800A1BD5339BB3E180C8 (ArraySegment_1_tE928FEFF2D241030C2398A3927D480EB133E4D86* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14513,8 +14513,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA511863DE58D929BFC62800A1BD5339BB3E180C8(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m7AE59056FD78812DF4F9F3D72B04DA9C7DDF4191 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14537,7 +14537,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m7AE59056FD78812DF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4 ArraySegment_1_get_Empty_m4C4A90FBD9D176995B1065C93FC7B56D97528D80 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14549,12 +14549,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t7E4B5335CD5FF77994F9639112C67DCF7B9CF0BA ArraySegment_1_GetEnumerator_m7D7926AA02FB79880C95CEFA9A603FCC9D04249A (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14570,8 +14570,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t7E4B5335CD5FF77994F9639112C67DCF7
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m33FEACE7D72D97FF551BB9B73DA060AEA1AE770F (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, DecalSubDrawCallU5BU5D_t2DCBDB552B5C46926B6924FD5D716E1BC9A1B955* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14595,7 +14595,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m33FEACE7D72D97FF551BB9B73DA060AEA1A
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4>(__this);
 	ArraySegment_1_CopyTo_m33FEACE7D72D97FF551BB9B73DA060AEA1AE770F(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m04D0B1E7FFF14979460463E0B7FA7BCB8D294847 (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14629,9 +14629,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m04D0B1E7FFF14979460463E0B7FA7BCB8D2
 	_returnValue = ArraySegment_1_Equals_m04D0B1E7FFF14979460463E0B7FA7BCB8D294847(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m996A86901818A20E14188A9043A6CD58EC1D617E (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14679,7 +14679,7 @@ IL2CPP_EXTERN_C  DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 Arra
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m996A86901818A20E14188A9043A6CD58EC1D617E(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC0139C8BA2093E846F535A11EBDD6E77DA6BF9E5 (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, int32_t ___0_index, DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14725,7 +14725,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC0139C8BA2093E846F535A11EBDD6E77DA6BF9E5(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m1BB229EAECAC52580DF09A861601A7F012F04CC7 (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14767,9 +14767,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m1BB229EAECAC52580DF09A861601A7F012F04CC7(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m66D5D7E22FBD4E71DAFE7BA55BE1129DD4C9EBD4 (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14817,10 +14817,10 @@ IL2CPP_EXTERN_C  DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 Arra
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m66D5D7E22FBD4E71DAFE7BA55BE1129DD4C9EBD4(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m536973EBD9C4297010532505209CDCCA1483508F (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, DecalSubDrawCall_t68CDD2E663F805776DE0281AB4FAEDC8B8D9EC49 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14846,8 +14846,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m536973EBD9C4297010532505209CDCCA1483508F(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m1911184F107DCAA6F9375D65B8F0DDDE0D1581F8 (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14870,7 +14870,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m1911184F107DCAA6F9375D65B8F0DDDE0D1581F8(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m1FF5B403BB4FF382F5D2B452466BDCF68E25E1E7 (ArraySegment_1_t7766BB3BD5F828D4A8C980DAC09AF475ED9E60B4* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14893,8 +14893,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m1FF5B403BB4FF382F5D2B452466BDCF68E25E1E7(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m5F9FA5EA69314EA5E5C3F6FD52D167E385AB2E8B (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14917,7 +14917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m5F9FA5EA69314EA5E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6 ArraySegment_1_get_Empty_mAB3BBE583024AFA92D1292994208F49D783BBD28 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14929,12 +14929,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t6391C179941127CD446BF4841882A
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t672E51232C74B43BFD039796C420C42DD8C76E48 ArraySegment_1_GetEnumerator_mB2E54BBC66C0340EF6D429500EE0C2B7EF0C0304 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14950,8 +14950,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t672E51232C74B43BFD039796C420C42DD
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m107338B9B9E1E689884EF45795A263291E1733FA (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, DepthPyramidConstantsU5BU5D_t55E6CFEFFB1F2434211E69D697FCA6798FF4B170* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -14975,7 +14975,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m107338B9B9E1E689884EF45795A263291E1
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6>(__this);
 	ArraySegment_1_CopyTo_m107338B9B9E1E689884EF45795A263291E1733FA(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mB1F5D62F0638E21BD7392B3217FE249FC485EBE0 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15009,9 +15009,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mB1F5D62F0638E21BD7392B3217FE249FC48
 	_returnValue = ArraySegment_1_Equals_mB1F5D62F0638E21BD7392B3217FE249FC485EBE0(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFF587EA8350F0D6C1298C16ACAC9434C94A7D11F (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15059,7 +15059,7 @@ IL2CPP_EXTERN_C  DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFF587EA8350F0D6C1298C16ACAC9434C94A7D11F(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m8C1459E9A83FA9CB6240881D7A7A3A6653C29F13 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, int32_t ___0_index, DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15105,7 +15105,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m8C1459E9A83FA9CB6240881D7A7A3A6653C29F13(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m2B05FD859746CA7CF7740FFE50A1940DFA756067 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15147,9 +15147,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m2B05FD859746CA7CF7740FFE50A1940DFA756067(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m3E0B11248500BFD4632CDF20E29D6F3A90462B06 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15197,10 +15197,10 @@ IL2CPP_EXTERN_C  DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m3E0B11248500BFD4632CDF20E29D6F3A90462B06(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mCB50A666E7F731BFFE1BE8BBD5751967F5539DB3 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, DepthPyramidConstants_tFA9DFC092FF514DD7689EA5B8FD83EDCFDCA72DB ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15226,8 +15226,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mCB50A666E7F731BFFE1BE8BBD5751967F5539DB3(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m586F1D27A86891D8C94A8796717AFA44B0069A53 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15250,7 +15250,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m586F1D27A86891D8C94A8796717AFA44B0069A53(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m25B5798726849A6FF3414FD93035C0FCA9156C53 (ArraySegment_1_t6391C179941127CD446BF4841882AF95942DE8D6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15273,8 +15273,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m25B5798726849A6FF3414FD93035C0FCA9156C53(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mC874E0B0911531CFAD99770BC22AAEC8648E58B1 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15297,7 +15297,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mC874E0B0911531CFA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D ArraySegment_1_get_Empty_m07FDEF7E18BA0B7049D2FFD8E6EBC319A0B2F649 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15309,12 +15309,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1B4D2B849CFFDEEDF5AC84E118C1EE00CEE79DDA ArraySegment_1_GetEnumerator_mF00AE80719F6D9C69D717055EBDE3A25170ADF6E (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15330,8 +15330,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1B4D2B849CFFDEEDF5AC84E118C1EE00C
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m24A58D1A30D15D28C75CCC2F77CC684384E0DAEC (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15355,7 +15355,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m24A58D1A30D15D28C75CCC2F77CC684384E
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D>(__this);
 	ArraySegment_1_CopyTo_m24A58D1A30D15D28C75CCC2F77CC684384E0DAEC(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mF4738F44F7C3F3A7AC27A8AB3860187FD0A6829E (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15389,9 +15389,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mF4738F44F7C3F3A7AC27A8AB3860187FD0A
 	_returnValue = ArraySegment_1_Equals_mF4738F44F7C3F3A7AC27A8AB3860187FD0A6829E(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mA0799F6736E5DD3188924823509EBE47242C1A93 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15439,7 +15439,7 @@ IL2CPP_EXTERN_C  double ArraySegment_1_System_Collections_Generic_IListU3CTU3E_g
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mA0799F6736E5DD3188924823509EBE47242C1A93(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m90475E8325AC7E26CE306B66595455B7D06767E0 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, int32_t ___0_index, double ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15485,7 +15485,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m90475E8325AC7E26CE306B66595455B7D06767E0(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m11BB53872945D21940B483564CFCCA5851339FD1 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, double ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15527,9 +15527,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m11BB53872945D21940B483564CFCCA5851339FD1(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mCE38655A1BC87090168B4B7FE9543A2FE176FF94 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15577,10 +15577,10 @@ IL2CPP_EXTERN_C  double ArraySegment_1_System_Collections_Generic_IReadOnlyListU
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mCE38655A1BC87090168B4B7FE9543A2FE176FF94(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m48E5584E073B93B67BFD622048E7071299ED1500 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, double ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15606,8 +15606,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m48E5584E073B93B67BFD622048E7071299ED1500(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m5743684F241026C2BAF49796527B7E5C55AC5F81 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15630,7 +15630,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m5743684F241026C2BAF49796527B7E5C55AC5F81(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m89603C08B8B1526179D416719A7B42D5B19D0F25 (ArraySegment_1_tF0BFB2548C31F47C991C331D52DB5489F4D9113D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15653,8 +15653,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m89603C08B8B1526179D416719A7B42D5B19D0F25(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m66E6B24F9B02832892798DB07795B2967C42D929 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15677,7 +15677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m66E6B24F9B0283289
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66 ArraySegment_1_get_Empty_mE68395EB6C0EA83218E24C193264A879C4B11C33 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15689,12 +15689,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t4BF278BF0CC89916E043FD2E60316635448DEEC1 ArraySegment_1_GetEnumerator_mBD19A2538FA2A5447569097433C8381AD9D3D727 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15710,8 +15710,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t4BF278BF0CC89916E043FD2E603166354
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m4B771603393E99AC2543F55408843917DF9E64D7 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, DrawBatchU5BU5D_t829B79D77D3C2C1D1CC699A99043B7FE69A222CC* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15735,7 +15735,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m4B771603393E99AC2543F55408843917DF9
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66>(__this);
 	ArraySegment_1_CopyTo_m4B771603393E99AC2543F55408843917DF9E64D7(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m8AF6426BC5E112FFF97C8818517D4825358C8FF9 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15769,9 +15769,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m8AF6426BC5E112FFF97C8818517D4825358
 	_returnValue = ArraySegment_1_Equals_m8AF6426BC5E112FFF97C8818517D4825358C8FF9(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mCA9ECFE8CE23961308F39EEA42E699341F513BF3 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15819,7 +15819,7 @@ IL2CPP_EXTERN_C  DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ArraySegmen
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mCA9ECFE8CE23961308F39EEA42E699341F513BF3(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mBA83DC9CBA5A58D5A852885D6EC2F77E5AFF62F4 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, int32_t ___0_index, DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15865,7 +15865,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mBA83DC9CBA5A58D5A852885D6EC2F77E5AFF62F4(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mA29C9C99C6D0F4A0F1455F1B4DC7B3054E83BEC4 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15907,9 +15907,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mA29C9C99C6D0F4A0F1455F1B4DC7B3054E83BEC4(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mE030EDBB36D8F23F558AF013833AFE024189F01E (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15957,10 +15957,10 @@ IL2CPP_EXTERN_C  DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ArraySegmen
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mE030EDBB36D8F23F558AF013833AFE024189F01E(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mAC440DFF7E9FED061D72578065517C0A79E1337E (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, DrawBatch_t5B13B0C8AFD02B2878B6FA9ED48DDA1A0696F5FF ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -15986,8 +15986,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mAC440DFF7E9FED061D72578065517C0A79E1337E(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m23E51174B3EF5EC744DF48B755FC15BEA9F99474 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16010,7 +16010,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m23E51174B3EF5EC744DF48B755FC15BEA9F99474(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2109BD333B18A0D5758D105F2B8B3FDEDB47A996 (ArraySegment_1_tDF02E5AC86049DB6AE7B58D7F0259AA0A684FA66* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16033,8 +16033,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2109BD333B18A0D5758D105F2B8B3FDEDB47A996(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m53B76AA9A319ADE1B6476B628B375DDF1111BD20 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16057,7 +16057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m53B76AA9A319ADE1B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1 ArraySegment_1_get_Empty_m965A9F3DA9F0DBC6D7022892BCA948EDA7F3CE8C (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16069,12 +16069,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1CDA088D2CD253AEA1C3B1139A917262CDCD9B81 ArraySegment_1_GetEnumerator_m1D2E821A2D02B816069CCCD0C532F6DD6F7A2F0D (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16090,8 +16090,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1CDA088D2CD253AEA1C3B1139A917262C
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m6A243D6BDD74300A25359F749A28DEB43D8DC0A2 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, DrawBufferRangeU5BU5D_t6B42ADE630C5C9FFF52E20462A038BB9696764DB* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16115,7 +16115,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m6A243D6BDD74300A25359F749A28DEB43D8
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1>(__this);
 	ArraySegment_1_CopyTo_m6A243D6BDD74300A25359F749A28DEB43D8DC0A2(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m39A9D7B12C95EA2C1FC10F4965E53110CE2BAA05 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16149,9 +16149,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m39A9D7B12C95EA2C1FC10F4965E53110CE2
 	_returnValue = ArraySegment_1_Equals_m39A9D7B12C95EA2C1FC10F4965E53110CE2BAA05(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m4A0AE441DBCB42B6A6715F822984A97B52C3C5D7 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16199,7 +16199,7 @@ IL2CPP_EXTERN_C  DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 Array
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m4A0AE441DBCB42B6A6715F822984A97B52C3C5D7(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m98C4F52B8A58FE25E06295BF800C7AA64B8D8609 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, int32_t ___0_index, DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16245,7 +16245,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m98C4F52B8A58FE25E06295BF800C7AA64B8D8609(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD430F7DCC96CBDA4E9335CB09B9CFDBB010078A7 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16287,9 +16287,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD430F7DCC96CBDA4E9335CB09B9CFDBB010078A7(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mB3C3902ADDFB016CB14C12B3774ABB81DB041AD7 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16337,10 +16337,10 @@ IL2CPP_EXTERN_C  DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 Array
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mB3C3902ADDFB016CB14C12B3774ABB81DB041AD7(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m7CE37554B2AA50D2DE488A3CCE31284B233B8453 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16366,8 +16366,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m7CE37554B2AA50D2DE488A3CCE31284B233B8453(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBD69FB5731A3A07B4A751F84F67A7BCF817CBF24 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16390,7 +16390,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBD69FB5731A3A07B4A751F84F67A7BCF817CBF24(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2E849949421BBDA2C18269FE411D5CA3425F2A44 (ArraySegment_1_tBBF03E512D84A5CB5B6F5851F1A65DF7139167E1* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16413,8 +16413,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m2E849949421BBDA2C18269FE411D5CA3425F2A44(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE4BFDD9287281AF411442A9A4022C3BFD9F5F8B5 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16437,7 +16437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE4BFDD9287281AF41
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9 ArraySegment_1_get_Empty_m7FA9142A0C7CD450E771FCF189361E277334A119 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16449,12 +16449,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tEB1680155623E765EB1DBABD43F769BE43DF56B2 ArraySegment_1_GetEnumerator_m6589B9353C47DD79971E986643527337ED42D537 (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16470,8 +16470,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tEB1680155623E765EB1DBABD43F769BE4
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m945ECD4F36DE0471C494F3152E5186D5BCB71FD0 (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, DrawInstanceU5BU5D_t9DBBC0799EF5C6F30EA5861249C829B0B42FE6FC* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16495,7 +16495,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m945ECD4F36DE0471C494F3152E5186D5BCB
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9>(__this);
 	ArraySegment_1_CopyTo_m945ECD4F36DE0471C494F3152E5186D5BCB71FD0(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m66213B51FEA10C54F833AC1D6C1CD2D2AF036D9E (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16529,9 +16529,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m66213B51FEA10C54F833AC1D6C1CD2D2AF0
 	_returnValue = ArraySegment_1_Equals_m66213B51FEA10C54F833AC1D6C1CD2D2AF036D9E(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mAC145A7552C9B84D8727F15FAEC09081AAA0391D (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16579,7 +16579,7 @@ IL2CPP_EXTERN_C  DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mAC145A7552C9B84D8727F15FAEC09081AAA0391D(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mBBBCA2C15A9E5C04B9CDA967E60ED5E446FE898B (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, int32_t ___0_index, DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16625,7 +16625,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mBBBCA2C15A9E5C04B9CDA967E60ED5E446FE898B(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD677536B71349AE8F8CBA3DE6DE9F5CE620A2F5C (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16667,9 +16667,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mD677536B71349AE8F8CBA3DE6DE9F5CE620A2F5C(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mEF9ABF4BD529D0FE51B1F8D8D86BDF6BC9FF4624 (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16717,10 +16717,10 @@ IL2CPP_EXTERN_C  DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mEF9ABF4BD529D0FE51B1F8D8D86BDF6BC9FF4624(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m32153E2D3D581E14DF498150D65ADFF3E87BAB26 (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, DrawInstance_tBE712DD78F80BD1B66343AC3B9A55ACFE80E8AF8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16746,8 +16746,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m32153E2D3D581E14DF498150D65ADFF3E87BAB26(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0F094AB07A7E80C12DEECCEA9B5A67C0B379CF36 (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16770,7 +16770,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0F094AB07A7E80C12DEECCEA9B5A67C0B379CF36(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mE8E0BE8E38C95F948A06212B37A8D918DAB63FA9 (ArraySegment_1_t36BFF3B5C66942E79675EC7A55A8C43E889473F9* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16793,8 +16793,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mE8E0BE8E38C95F948A06212B37A8D918DAB63FA9(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mBE96E4428C04E747EFE49EDAAE54897F5204CBF3 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16817,7 +16817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mBE96E4428C04E747E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5 ArraySegment_1_get_Empty_mEE65D6E975ECA6BC4B5E6727905418557FF77735 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16829,12 +16829,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t8BBC1158163194BA5FD13E60F5784
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t2EE6733DC4E29FDFC4EA1EBA7AB68103B426F664 ArraySegment_1_GetEnumerator_m755956F3E31DA16D1876DCBFCBBC495D58E6E028 (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16850,8 +16850,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t2EE6733DC4E29FDFC4EA1EBA7AB68103B
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m275666956E401030984B701920D5766E4C4450E4 (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, DrawKeyU5BU5D_t47AF94EFDAB6DAB389D9650E5AB0BF945042CDD5* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16875,7 +16875,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m275666956E401030984B701920D5766E4C4
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5>(__this);
 	ArraySegment_1_CopyTo_m275666956E401030984B701920D5766E4C4450E4(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mCC1516C267EAA694D0C94CF0BC43F62D9FA5B70F (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16909,9 +16909,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mCC1516C267EAA694D0C94CF0BC43F62D9FA
 	_returnValue = ArraySegment_1_Equals_mCC1516C267EAA694D0C94CF0BC43F62D9FA5B70F(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m4F8E57252E1243E6CA6B3AAE27EA5770072437F5 (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -16959,7 +16959,7 @@ IL2CPP_EXTERN_C  DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ArraySegment_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m4F8E57252E1243E6CA6B3AAE27EA5770072437F5(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mFF7F49059D987F908FEBF33295EA89FCCA34A3DF (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, int32_t ___0_index, DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17005,7 +17005,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mFF7F49059D987F908FEBF33295EA89FCCA34A3DF(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB1EB646089D5B6E43E6DEF4BFEEB7B0CB58F1B4B (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17047,9 +17047,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB1EB646089D5B6E43E6DEF4BFEEB7B0CB58F1B4B(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mCDD45ABC0D45B83E350C17BC2C7E1AFAD0E76C2C (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17097,10 +17097,10 @@ IL2CPP_EXTERN_C  DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ArraySegment_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mCDD45ABC0D45B83E350C17BC2C7E1AFAD0E76C2C(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mE6895022D5A87ABA357487BEA19B2027356C7A62 (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, DrawKey_t3B4EE6E2AE19E9DD7C1731E60C6A7B39FEEA1C94 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17126,8 +17126,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mE6895022D5A87ABA357487BEA19B2027356C7A62(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBA3843D40D4FED744EA1DC4BB7184937385170AD (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17150,7 +17150,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBA3843D40D4FED744EA1DC4BB7184937385170AD(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m4A245E22828B5F08C76C38C0136812F86CDF7E59 (ArraySegment_1_t8BBC1158163194BA5FD13E60F5784F32A4E5BDB5* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17173,8 +17173,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m4A245E22828B5F08C76C38C0136812F86CDF7E59(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE8F646B705C7C42F961CAC805C7E7E3121343E6D (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17197,7 +17197,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE8F646B705C7C42F9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025 ArraySegment_1_get_Empty_m1AF713FD9ADC57D5A024923F234BC041A99D9072 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17209,12 +17209,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t504B359936A9CAF03BDFDE11F1BA4A9F197227C1 ArraySegment_1_GetEnumerator_mAA3DCF157DC968390ACF8FCD07F2233C1D85FA1F (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17230,8 +17230,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t504B359936A9CAF03BDFDE11F1BA4A9F1
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m3087C992AA9EB06D3882664BB8727516E46E1E5B (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, DrawRangeU5BU5D_t112D152A7F5656429A0FB1BEA91FFD5C32D0BA6C* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17255,7 +17255,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m3087C992AA9EB06D3882664BB8727516E46
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025>(__this);
 	ArraySegment_1_CopyTo_m3087C992AA9EB06D3882664BB8727516E46E1E5B(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m1720E562367D0DEED92A9F7EFFE43156DA53D9B5 (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17289,9 +17289,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m1720E562367D0DEED92A9F7EFFE43156DA5
 	_returnValue = ArraySegment_1_Equals_m1720E562367D0DEED92A9F7EFFE43156DA53D9B5(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5C3C393167A9933FBD7540A3435F12A0280C4A04 (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17339,7 +17339,7 @@ IL2CPP_EXTERN_C  DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ArraySegmen
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m5C3C393167A9933FBD7540A3435F12A0280C4A04(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC72FFDC666CF58EFC9B12EB653CA9A6F724A3C59 (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, int32_t ___0_index, DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17385,7 +17385,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC72FFDC666CF58EFC9B12EB653CA9A6F724A3C59(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m52129ECDE013C07693249445A09CB6372EDA093D (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17427,9 +17427,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m52129ECDE013C07693249445A09CB6372EDA093D(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mE75534339739E992BA7249E6D8A6685ACB9CED91 (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17477,10 +17477,10 @@ IL2CPP_EXTERN_C  DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ArraySegmen
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mE75534339739E992BA7249E6D8A6685ACB9CED91(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m285C28018AB74C27262304461589D047EC232F09 (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, DrawRange_tFF5914E68DE5FBB5AE71F729F834D72149A6B010 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17506,8 +17506,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m285C28018AB74C27262304461589D047EC232F09(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3A4A3ACFE1CB7F24A8843FE157FE40EE198388C5 (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17530,7 +17530,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3A4A3ACFE1CB7F24A8843FE157FE40EE198388C5(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA6CE73CB054912211C207B93C1766D1C8200925E (ArraySegment_1_tFE08CE835EBD5781C333FDFA47A17893B020E025* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17553,8 +17553,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mA6CE73CB054912211C207B93C1766D1C8200925E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mA1503C101F8099664DA268F70D5F6C66A596747C (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17577,7 +17577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mA1503C101F8099664
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B ArraySegment_1_get_Empty_mB5542CA89667A2C7F7B8813A927BF0CBF44FC26B (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17589,12 +17589,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t460BFF31FFB33AE6B7CFAB7D264B01C6A6505EAD ArraySegment_1_GetEnumerator_mF353C061270EC7199BE9F9B5C62F706433154644 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17610,8 +17610,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t460BFF31FFB33AE6B7CFAB7D264B01C6A
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m730FB3C37921A5F3C6CF290054912D203CA4192C (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, EasingFunctionU5BU5D_t3EEBBFFAD92EA74C3960D5F78D2A98BCEEA62E49* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17635,7 +17635,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m730FB3C37921A5F3C6CF290054912D203CA
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B>(__this);
 	ArraySegment_1_CopyTo_m730FB3C37921A5F3C6CF290054912D203CA4192C(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m05EE7A8E4BF38BE08F2DDB7E0F44001AEB57644E (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17669,9 +17669,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m05EE7A8E4BF38BE08F2DDB7E0F44001AEB5
 	_returnValue = ArraySegment_1_Equals_m05EE7A8E4BF38BE08F2DDB7E0F44001AEB57644E(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mDC577A94134E1CC54E7BB07879D5C4CB4EA8DD29 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17719,7 +17719,7 @@ IL2CPP_EXTERN_C  EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ArrayS
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mDC577A94134E1CC54E7BB07879D5C4CB4EA8DD29(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m358DABA0040F11039161A6354A7205EBEE463A16 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, int32_t ___0_index, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17765,7 +17765,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m358DABA0040F11039161A6354A7205EBEE463A16(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m03D70A54CEA754320B8C743D6556460DD85E3008 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17807,9 +17807,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m03D70A54CEA754320B8C743D6556460DD85E3008(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mD50203026C2BCE48ECEE35ECC94B0886B0433174 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17857,10 +17857,10 @@ IL2CPP_EXTERN_C  EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ArrayS
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mD50203026C2BCE48ECEE35ECC94B0886B0433174(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m7F19910E9DC229B61A227383CAD639C1CE5DFF13 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17886,8 +17886,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m7F19910E9DC229B61A227383CAD639C1CE5DFF13(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mB1B3D221CE66B45D4FFBBFA3EA95C1AA23026154 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17910,7 +17910,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mB1B3D221CE66B45D4FFBBFA3EA95C1AA23026154(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mD511F0546B9A0E4BF606233B76692C22B78311D1 (ArraySegment_1_tC0D7DCDDEF2DFB0BA9FC147715A2F62A6E9DF69B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17933,8 +17933,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mD511F0546B9A0E4BF606233B76692C22B78311D1(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE7AD0E84878972B291BB29820788D5AC48585853 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17957,7 +17957,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE7AD0E84878972B29
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661 ArraySegment_1_get_Empty_m6CEFC5B368222D9F72C968FFBFFD47D73E346F91 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17969,12 +17969,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tAEFAF25E97A07B784C29985C00328
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tE707C98440CD7148701A4A3F60226C451EE3E45B ArraySegment_1_GetEnumerator_mECE2DA7F8CAFD7B2AE860F5AA27E692ABDCB9D36 (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -17990,8 +17990,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tE707C98440CD7148701A4A3F60226C451
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m09B93CE80575D583CAAB430635EBD40F9AA29884 (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, EmbeddedLODBufferU5BU5D_tE9306A2B9F9117018BC148A2D7AC217806AAF0F1* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18015,7 +18015,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m09B93CE80575D583CAAB430635EBD40F9AA
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661>(__this);
 	ArraySegment_1_CopyTo_m09B93CE80575D583CAAB430635EBD40F9AA29884(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m510AAC99B576736569CA7D208AFB0DB284BAE144 (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18049,9 +18049,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m510AAC99B576736569CA7D208AFB0DB284B
 	_returnValue = ArraySegment_1_Equals_m510AAC99B576736569CA7D208AFB0DB284BAE144(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m1760359FF50014F1681A5BBDABCD36D03021F4AF (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18099,7 +18099,7 @@ IL2CPP_EXTERN_C  EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B Arr
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m1760359FF50014F1681A5BBDABCD36D03021F4AF(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m95945533C3A883317DE1C98523EAFC05406F9949 (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, int32_t ___0_index, EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18145,7 +18145,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m95945533C3A883317DE1C98523EAFC05406F9949(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mFC02560380860C27389251736D45E4008F5DF3BC (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18187,9 +18187,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mFC02560380860C27389251736D45E4008F5DF3BC(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m6EE34DC163546409B94E49A28016D844732EA01A (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18237,10 +18237,10 @@ IL2CPP_EXTERN_C  EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B Arr
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m6EE34DC163546409B94E49A28016D844732EA01A(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mB9E86DCA9CB33BFFA57C3D3809B02B9A1D177C60 (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, EmbeddedLODBuffer_t6D75CECAC228D0710132158E77ACB46D0C43027B ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18266,8 +18266,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mB9E86DCA9CB33BFFA57C3D3809B02B9A1D177C60(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m271226AD99BCFA486C72521997A418343222D20C (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18290,7 +18290,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m271226AD99BCFA486C72521997A418343222D20C(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m52B930164468BAACFB3302E72CC7CFACA15354B8 (ArraySegment_1_tAEFAF25E97A07B784C29985C00328359D19C2661* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18313,8 +18313,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m52B930164468BAACFB3302E72CC7CFACA15354B8(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m7891D2652CBAFFADB62309B51F4C11C688576AB0 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18337,7 +18337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m7891D2652CBAFFADB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5 ArraySegment_1_get_Empty_mDC1317EA778C4FD4D1F9522D4F970261876F6871 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18349,12 +18349,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tA6B015200ED9461E6F5254876F8DC
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t0CF3386A257652938A4AB1BF45B4A54D4DDD8376 ArraySegment_1_GetEnumerator_m914280330FB70B82C06E352813DF57C20FB7AEB4 (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18370,8 +18370,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t0CF3386A257652938A4AB1BF45B4A54D4
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mAC99CF91F2F9141D841A90ED102D4F75B26AADDA (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, EntityIdU5BU5D_t8A607D0FD754ABFC6D83D6B358F75FEE0F9B6FB9* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18395,7 +18395,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mAC99CF91F2F9141D841A90ED102D4F75B26
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5>(__this);
 	ArraySegment_1_CopyTo_mAC99CF91F2F9141D841A90ED102D4F75B26AADDA(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m3D287DFBA95391AA1036FB13500386FC307A2A3B (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18429,9 +18429,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m3D287DFBA95391AA1036FB13500386FC307
 	_returnValue = ArraySegment_1_Equals_m3D287DFBA95391AA1036FB13500386FC307A2A3B(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9B9287F2900042BF680938D00C45F18F28B94720 (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18479,7 +18479,7 @@ IL2CPP_EXTERN_C  EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ArraySegment
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m9B9287F2900042BF680938D00C45F18F28B94720(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC693A7985B2E58F863B27D31F61736DCDA269C0B (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, int32_t ___0_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18525,7 +18525,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mC693A7985B2E58F863B27D31F61736DCDA269C0B(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m59FCDDC0BF711775F90EA720FEF1EEFB57793D08 (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18567,9 +18567,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m59FCDDC0BF711775F90EA720FEF1EEFB57793D08(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m4DC33AE963915F78B5A8853919B5FB16AB9FF5A2 (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18617,10 +18617,10 @@ IL2CPP_EXTERN_C  EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ArraySegment
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m4DC33AE963915F78B5A8853919B5FB16AB9FF5A2(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC4AFCCF8387CEBAF363CC418B8E014C7C0CC0FEA (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18646,8 +18646,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC4AFCCF8387CEBAF363CC418B8E014C7C0CC0FEA(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0B12445FE3514DE3939DA527487BC6C64B96B269 (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18670,7 +18670,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m0B12445FE3514DE3939DA527487BC6C64B96B269(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mD5294A35C4D6B5E4DCB0D6BA65B04D3F4BDFD0CE (ArraySegment_1_tA6B015200ED9461E6F5254876F8DC93C7F6564F5* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18693,8 +18693,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mD5294A35C4D6B5E4DCB0D6BA65B04D3F4BDFD0CE(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m90EDA2E8889BDA43F41AABA0F70464F2E77027FB (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18717,7 +18717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m90EDA2E8889BDA43F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA ArraySegment_1_get_Empty_mD1CDF3CE9247E407A31B2B1A5900ED7728CF05C8 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18729,12 +18729,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B2
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t2BF644D76DA78EF1F2304225E2642FC0EE517136 ArraySegment_1_GetEnumerator_m651AB8AB525BB669CF11A4669602BD15A226DEA2 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18750,8 +18750,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t2BF644D76DA78EF1F2304225E2642FC0E
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m9737B4E85C1F4B3A048B96A3322B88FB0E1D5A07 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, FilterParameterU5BU5D_t0EF6EE29F03D6988D16E72B9209B753EE379FF58* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18775,7 +18775,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m9737B4E85C1F4B3A048B96A3322B88FB0E1
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA>(__this);
 	ArraySegment_1_CopyTo_m9737B4E85C1F4B3A048B96A3322B88FB0E1D5A07(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m5E8B4775BC4A51AA741B30ADD35066BCCF592DD7 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18809,9 +18809,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m5E8B4775BC4A51AA741B30ADD35066BCCF5
 	_returnValue = ArraySegment_1_Equals_m5E8B4775BC4A51AA741B30ADD35066BCCF592DD7(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mE882989C8CB3FF19A04EBC4B1888245E66888C80 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18859,7 +18859,7 @@ IL2CPP_EXTERN_C  FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 Array
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mE882989C8CB3FF19A04EBC4B1888245E66888C80(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m2BE71007DE4BFBF366FF6AC3B3C9D574DE159E52 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, int32_t ___0_index, FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18905,7 +18905,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m2BE71007DE4BFBF366FF6AC3B3C9D574DE159E52(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m40623AFFE36954E8B58D0F095379257EFA366E08 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18947,9 +18947,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m40623AFFE36954E8B58D0F095379257EFA366E08(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mA16B41350252EFF97CF3E7F34C99AFF51B2941DC (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -18997,10 +18997,10 @@ IL2CPP_EXTERN_C  FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 Array
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_mA16B41350252EFF97CF3E7F34C99AFF51B2941DC(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m51FBF7BCF243591FA90C592EBC3D00FA5E6DDC91 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19026,8 +19026,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m51FBF7BCF243591FA90C592EBC3D00FA5E6DDC91(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mA74D740ED8283F70DB9E9F3CA69EB4930FF4A523 (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19050,7 +19050,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mA74D740ED8283F70DB9E9F3CA69EB4930FF4A523(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m95EF6C09BE83F670AF590534AF113BC31779E7FB (ArraySegment_1_tD913EB2850BC5219E73B6D89DD1B215112AF5BCA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19073,8 +19073,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m95EF6C09BE83F670AF590534AF113BC31779E7FB(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m4582AF562E7DA2F77E16A5B0578954CAF3CC03A3 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19097,7 +19097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m4582AF562E7DA2F77
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721 ArraySegment_1_get_Empty_mBA2AC6BDF6540077D6105648ABB26D95AD3827F9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19109,12 +19109,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t7A7D73D797A812E235AB84A32005A
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t03EB93004DD758A69AE1425332EF980EF10FE0DC ArraySegment_1_GetEnumerator_m9AED4AC4D71D54BF41894C503355F83DAE620F6F (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19130,8 +19130,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t03EB93004DD758A69AE1425332EF980EF
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mFCFE24A2A0E1C3B958D711B9167009BD58A9F90B (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, FlattenedSelectorU5BU5D_tCFD484131041FE6AEF088704B99CA1C6DC732B27* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19155,7 +19155,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mFCFE24A2A0E1C3B958D711B9167009BD58A
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721>(__this);
 	ArraySegment_1_CopyTo_mFCFE24A2A0E1C3B958D711B9167009BD58A9F90B(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m420DC53761F537045A8D4D60FEC02B86DEED4C14 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19189,9 +19189,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m420DC53761F537045A8D4D60FEC02B86DEE
 	_returnValue = ArraySegment_1_Equals_m420DC53761F537045A8D4D60FEC02B86DEED4C14(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m835B1F87712504C3509B3C05961F5C4E30CAAE67 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19239,7 +19239,7 @@ IL2CPP_EXTERN_C  FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 Arr
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m835B1F87712504C3509B3C05961F5C4E30CAAE67(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m5A9688F8C7912AF85F63CF88A13518ABEB257173 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, int32_t ___0_index, FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19285,7 +19285,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m5A9688F8C7912AF85F63CF88A13518ABEB257173(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m8446109FC61210075BC447F4CC0B4269E112A8A1 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19327,9 +19327,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m8446109FC61210075BC447F4CC0B4269E112A8A1(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m4F806CD35841E63C50DB2B646E16B19C9C32F9F7 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19377,10 +19377,10 @@ IL2CPP_EXTERN_C  FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 Arr
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m4F806CD35841E63C50DB2B646E16B19C9C32F9F7(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m93444938699482B0C403DE2EDE751E0FD95603B0 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, FlattenedSelector_tB2AFFD9D91833D68734821D583367B18D35A0AC9 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19406,8 +19406,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m93444938699482B0C403DE2EDE751E0FD95603B0(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mD264A368E5C9635CE296AA409D0E41355A9D6ACE (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19430,7 +19430,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mD264A368E5C9635CE296AA409D0E41355A9D6ACE(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mD95F5A962B5DC2398DC914D3322D6BEB578DFDB9 (ArraySegment_1_t7A7D73D797A812E235AB84A32005A112EDD58721* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19453,8 +19453,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mD95F5A962B5DC2398DC914D3322D6BEB578DFDB9(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mD38DC52FA49B349DA0DA3FA387164D40A6834EE2 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19477,7 +19477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mD38DC52FA49B349DA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8 ArraySegment_1_get_Empty_m6275B6E17A7588D41D03ABBEB15135D76705D26F (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19489,12 +19489,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t08C04686DF364D03D501C417BF479
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tAAF65D4B4816C78A1995E1CA6CBD1157ECF1E176 ArraySegment_1_GetEnumerator_m549F8C5C148F43DE6605E36BA0DA6F4F3E1D8535 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19510,8 +19510,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tAAF65D4B4816C78A1995E1CA6CBD1157E
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m2BFC9C70AF87595B55668A6CEF14C87F1865CAC5 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, FlattenedSelectorPartU5BU5D_t6A3A49EF6948716EE80F0909EB9C7D5526F19643* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19535,7 +19535,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m2BFC9C70AF87595B55668A6CEF14C87F186
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8>(__this);
 	ArraySegment_1_CopyTo_m2BFC9C70AF87595B55668A6CEF14C87F1865CAC5(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m1BEE9AE959CD74F6AE7B976A78CB5EAB605F4740 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19569,9 +19569,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m1BEE9AE959CD74F6AE7B976A78CB5EAB605
 	_returnValue = ArraySegment_1_Equals_m1BEE9AE959CD74F6AE7B976A78CB5EAB605F4740(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m2D848E5B8B3F37F52E4E55F7D1FE1BE50BA0ADF9 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19619,7 +19619,7 @@ IL2CPP_EXTERN_C  FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m2D848E5B8B3F37F52E4E55F7D1FE1BE50BA0ADF9(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m74393579867AC12ABDC0B2F5593C9BBB3313EACC (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, int32_t ___0_index, FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19665,7 +19665,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m74393579867AC12ABDC0B2F5593C9BBB3313EACC(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m40785489BE175A36115F3260F66FC8A77F784918 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19707,9 +19707,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m40785489BE175A36115F3260F66FC8A77F784918(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m56E010DD377B57E4AC8CA0802503817193532706 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19757,10 +19757,10 @@ IL2CPP_EXTERN_C  FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m56E010DD377B57E4AC8CA0802503817193532706(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m3A0593D6A9C035F07DC47B4EEA196E9DF65C0B65 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, FlattenedSelectorPart_tD9EBC73D6704A9B622C3FF7F0DEB81EF0E115986 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19786,8 +19786,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m3A0593D6A9C035F07DC47B4EEA196E9DF65C0B65(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBADD9737F576C31C81CDA699101BC63089A5DCD5 (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19810,7 +19810,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mBADD9737F576C31C81CDA699101BC63089A5DCD5(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m16AC9A67198E675A12A1839F07CCA6EC29EB424F (ArraySegment_1_t08C04686DF364D03D501C417BF4798AA7FCC46D8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19833,8 +19833,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m16AC9A67198E675A12A1839F07CCA6EC29EB424F(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE9FD5C29927783B165D2AED4FD1CE84760415FCA (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19857,7 +19857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mE9FD5C29927783B16
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53 ArraySegment_1_get_Empty_m5482CF4E43A5373A5D33A8D9890F9DDC93573919 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19869,12 +19869,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DD
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t139E1C69DDDE30B7FC397A6875C4AFBD6EAE886B ArraySegment_1_GetEnumerator_m36796CAB319D2C02E9E3FCDA62B971B23D4C4FC9 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19890,8 +19890,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t139E1C69DDDE30B7FC397A6875C4AFBD6
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m76880E3FBE22D9348023268C70EAAABBB47FAB94 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, FrameTimingU5BU5D_t32DDC21D000DE3127D5DF845AFEC7B02A0AE390E* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19915,7 +19915,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m76880E3FBE22D9348023268C70EAAABBB47
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53>(__this);
 	ArraySegment_1_CopyTo_m76880E3FBE22D9348023268C70EAAABBB47FAB94(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m90079500F5932111CF4FD133CB16B78AA97ADE8A (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19949,9 +19949,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m90079500F5932111CF4FD133CB16B78AA97
 	_returnValue = ArraySegment_1_Equals_m90079500F5932111CF4FD133CB16B78AA97ADE8A(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFDCCA980E11F074BD79A1F9844A2917DA86695D8 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -19999,7 +19999,7 @@ IL2CPP_EXTERN_C  FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_mFDCCA980E11F074BD79A1F9844A2917DA86695D8(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mCBD1D2DC92196D3B97B6907AEE86F26852814AC4 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, int32_t ___0_index, FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20045,7 +20045,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_mCBD1D2DC92196D3B97B6907AEE86F26852814AC4(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m0BFE62A20D5ED34B2D69772BC8EB677EB08365C1 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20087,9 +20087,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m0BFE62A20D5ED34B2D69772BC8EB677EB08365C1(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m214634A49A3C0F7A225C91D9DED72E2F304DB076 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20137,10 +20137,10 @@ IL2CPP_EXTERN_C  FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ArraySegm
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m214634A49A3C0F7A225C91D9DED72E2F304DB076(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC08AA372F7EF78A2E2DA04B609F9D97DD6D6ED93 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, FrameTiming_tD5EE8535CF7DB0D391A5E9E0DB0CBEEA0D8600AD ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20166,8 +20166,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC08AA372F7EF78A2E2DA04B609F9D97DD6D6ED93(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m68BEDA82E409EB4C9CC3204D2C79A2FCC46CF096 (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20190,7 +20190,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m68BEDA82E409EB4C9CC3204D2C79A2FCC46CF096(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m800EF1E8DE0106384737EA142737120C4BE17D5B (ArraySegment_1_tC74148C6B4AFD45C5A62303FEC3DDA5DB8D10F53* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20213,8 +20213,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m800EF1E8DE0106384737EA142737120C4BE17D5B(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m5547E4995EEDA0D35DD9855ED866369C8734C103 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20237,7 +20237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m5547E4995EEDA0D35
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D ArraySegment_1_get_Empty_mE5DFF0C7EDCB3BC7DED5AEE63A20EDA974E4373A (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20249,12 +20249,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t3B1D42C38AB798EF0952D37CB2746
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t774D4F2286714D81F3102BA717E03199F80557CC ArraySegment_1_GetEnumerator_m2AA42CF127E073E1A410E0FA42A0244379476557 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20270,8 +20270,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t774D4F2286714D81F3102BA717E03199F
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mF5B970CF524FE00E62A76E29137251F978DE8EF7 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, GPUArchetypeDescU5BU5D_t35BCA149F78D6920A61F3959992DA4502531A90C* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20295,7 +20295,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mF5B970CF524FE00E62A76E29137251F978D
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D>(__this);
 	ArraySegment_1_CopyTo_mF5B970CF524FE00E62A76E29137251F978DE8EF7(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_mF3CF1225EC5BDEE3642E3AD650C5CE44152897D1 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20329,9 +20329,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_mF3CF1225EC5BDEE3642E3AD650C5CE44152
 	_returnValue = ArraySegment_1_Equals_mF3CF1225EC5BDEE3642E3AD650C5CE44152897D1(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m0224E3FA68DE055BBFAB247260EEB83383C255B7 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20379,7 +20379,7 @@ IL2CPP_EXTERN_C  GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 Arra
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m0224E3FA68DE055BBFAB247260EEB83383C255B7(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m030DE79F4F51A8DC56A17E3650692871D1D154D9 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, int32_t ___0_index, GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20425,7 +20425,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m030DE79F4F51A8DC56A17E3650692871D1D154D9(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mAC64DAEA7DD01B7B67FD037A374262D1876BA33D (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20467,9 +20467,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mAC64DAEA7DD01B7B67FD037A374262D1876BA33D(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m925FF848E254D9615F330DCD2ECB6E4C80F36574 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20517,10 +20517,10 @@ IL2CPP_EXTERN_C  GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 Arra
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m925FF848E254D9615F330DCD2ECB6E4C80F36574(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mD000E07705D706C0BB9D3050D12B58DD3C7DFFB6 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, GPUArchetypeDesc_tCCADCACBC0F97F53C24CF2FE19C4D9B0ABD4F476 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20546,8 +20546,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mD000E07705D706C0BB9D3050D12B58DD3C7DFFB6(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m17C81F0A3AAB030B4ACB5EB8D8BFB2EA9FA9D960 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20570,7 +20570,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m17C81F0A3AAB030B4ACB5EB8D8BFB2EA9FA9D960(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mBB26F6A22D8D27E8CA4D08C0B299890E683CB8D8 (ArraySegment_1_t3B1D42C38AB798EF0952D37CB27461DE098C4E0D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20593,8 +20593,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_mBB26F6A22D8D27E8CA4D08C0B299890E683CB8D8(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mF8B83C3A1691FEB9171ADC18CF1FA7CAB13C6D3E (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20617,7 +20617,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mF8B83C3A1691FEB91
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C ArraySegment_1_get_Empty_m717ED1C98800C2507F9200AE01956132D0D48BDB (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20629,12 +20629,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA44CB5754F23180B041BBC580942FB176FC823F7 ArraySegment_1_GetEnumerator_mFEE954D348AF17C2B9F31E904E352A85B58E19F2 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20650,8 +20650,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA44CB5754F23180B041BBC580942FB176
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_m6CAB5D52DD39509FE5D34E262DE12535441BAFC1 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, GPUArchetypeHandleU5BU5D_t0C6473AE4A220A936B129F1C40B790B03BCE8E58* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20675,7 +20675,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_m6CAB5D52DD39509FE5D34E262DE12535441
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C>(__this);
 	ArraySegment_1_CopyTo_m6CAB5D52DD39509FE5D34E262DE12535441BAFC1(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m36BE543BCD7F332E64237C468910FA41742B9CC3 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20709,9 +20709,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m36BE543BCD7F332E64237C468910FA41742
 	_returnValue = ArraySegment_1_Equals_m36BE543BCD7F332E64237C468910FA41742B9CC3(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m117BEC98D0FE40A7113BDE25EBFF5B95C905E656 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20759,7 +20759,7 @@ IL2CPP_EXTERN_C  GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB Ar
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m117BEC98D0FE40A7113BDE25EBFF5B95C905E656(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m9FC674C47B2DAB4DD3EB097AA8B2CD3D879DA2A9 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, int32_t ___0_index, GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20805,7 +20805,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m9FC674C47B2DAB4DD3EB097AA8B2CD3D879DA2A9(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB496493C88DFF35A56E4BC5222E4BA46C8E8AF91 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20847,9 +20847,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_mB496493C88DFF35A56E4BC5222E4BA46C8E8AF91(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m94086812FFD601870E3A41AFB0F6A9E72F060858 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20897,10 +20897,10 @@ IL2CPP_EXTERN_C  GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB Ar
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m94086812FFD601870E3A41AFB0F6A9E72F060858(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC5BCBAFA990AD46A1E23D402AE69C8CBE9DC7491 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, GPUArchetypeHandle_t4B8DB32EBCD8FFA94BCD4FD28FEC39E4A42054EB ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20926,8 +20926,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_mC5BCBAFA990AD46A1E23D402AE69C8CBE9DC7491(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m7B63F7675F7C27CAC456C732037D01F65A691A5F (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20950,7 +20950,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m7B63F7675F7C27CAC456C732037D01F65A691A5F(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m3816FE41C301E268742BE3733CD148ED565C4C62 (ArraySegment_1_tD0FEEDD7BE0CAD5B2BBA229CF1B9A9606A39025C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20973,8 +20973,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m3816FE41C301E268742BE3733CD148ED565C4C62(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mB6BC85FD3CD71054F553734775014DD8266EFC6B (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -20997,7 +20997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_mB6BC85FD3CD71054F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 969
+// Method Definition Index: 971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98 ArraySegment_1_get_Empty_m6A4A9DD47E079A516C99A3D1BF83A1C552CDFC5A (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21009,12 +21009,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6
 		return L_0;
 	}
 }
-// Method Definition Index: 970
-// Method Definition Index: 971
 // Method Definition Index: 972
 // Method Definition Index: 973
 // Method Definition Index: 974
 // Method Definition Index: 975
+// Method Definition Index: 976
+// Method Definition Index: 977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t640FED115D162B252A5EB8DAA58EBF7FD6933BC4 ArraySegment_1_GetEnumerator_m4EC3E2ED9CA84634B0653088AC9FE99E97E2CD40 (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21030,8 +21030,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t640FED115D162B252A5EB8DAA58EBF7FD
 		return L_1;
 	}
 }
-// Method Definition Index: 976
-// Method Definition Index: 977
+// Method Definition Index: 978
+// Method Definition Index: 979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_CopyTo_mD25079C3B579B0770F6581FB152663BF0F88AE7B (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, GPUComponentU5BU5D_t4CEF8DDC1C0E8F795824E59F0F45037F469A24DB* ___0_destination, int32_t ___1_destinationIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21055,7 +21055,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_CopyTo_mD25079C3B579B0770F6581FB152663BF0F8
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98>(__this);
 	ArraySegment_1_CopyTo_mD25079C3B579B0770F6581FB152663BF0F88AE7B(_thisAdjusted, ___0_destination, ___1_destinationIndex, method);
 }
-// Method Definition Index: 978
+// Method Definition Index: 980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_Equals_m2C924BB591D4B769549DCAA59D2A764C1BDF7467 (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21089,9 +21089,9 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_Equals_m2C924BB591D4B769549DCAA59D2A764C1BD
 	_returnValue = ArraySegment_1_Equals_m2C924BB591D4B769549DCAA59D2A764C1BDF7467(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 979
-// Method Definition Index: 980
 // Method Definition Index: 981
+// Method Definition Index: 982
+// Method Definition Index: 983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m595D69A65A7F88E7B72264EBBB6E0F8F8BFF9DCD (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21139,7 +21139,7 @@ IL2CPP_EXTERN_C  GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_get_Item_m595D69A65A7F88E7B72264EBBB6E0F8F8BFF9DCD(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 982
+// Method Definition Index: 984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m004CF62131E446AE10943DADFC4A758448EAACED (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, int32_t ___0_index, GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21185,7 +21185,7 @@ IL2CPP_EXTERN_C  void ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98>(__this);
 	ArraySegment_1_System_Collections_Generic_IListU3CTU3E_set_Item_m004CF62131E446AE10943DADFC4A758448EAACED(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 983
+// Method Definition Index: 985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m17C3EF73B3AF47E4E2464AF3AC9FF43032433773 (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21227,9 +21227,9 @@ IL2CPP_EXTERN_C  int32_t ArraySegment_1_System_Collections_Generic_IListU3CTU3E_
 	_returnValue = ArraySegment_1_System_Collections_Generic_IListU3CTU3E_IndexOf_m17C3EF73B3AF47E4E2464AF3AC9FF43032433773(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 984
-// Method Definition Index: 985
 // Method Definition Index: 986
+// Method Definition Index: 987
+// Method Definition Index: 988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m44932E3AFA577FDF4BD9D4E47726635360AA0A94 (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21277,10 +21277,10 @@ IL2CPP_EXTERN_C  GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ArraySeg
 	_returnValue = ArraySegment_1_System_Collections_Generic_IReadOnlyListU3CTU3E_get_Item_m44932E3AFA577FDF4BD9D4E47726635360AA0A94(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 987
-// Method Definition Index: 988
 // Method Definition Index: 989
 // Method Definition Index: 990
+// Method Definition Index: 991
+// Method Definition Index: 992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m40D4292E493899DCC2C17A15174D6F642128CEE1 (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, GPUComponent_t8FD8EC8948F8DBF3EF03AA177841FD2D03EC3C01 ___0_item, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21306,8 +21306,8 @@ IL2CPP_EXTERN_C  bool ArraySegment_1_System_Collections_Generic_ICollectionU3CTU
 	_returnValue = ArraySegment_1_System_Collections_Generic_ICollectionU3CTU3E_Contains_m40D4292E493899DCC2C17A15174D6F642128CEE1(_thisAdjusted, ___0_item, method);
 	return _returnValue;
 }
-// Method Definition Index: 991
-// Method Definition Index: 992
+// Method Definition Index: 993
+// Method Definition Index: 994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m2D4AA9A6BDBD894A1DA009A9E7940E97CB65A3CA (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21330,7 +21330,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_Generic_IEnume
 	_returnValue = ArraySegment_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m2D4AA9A6BDBD894A1DA009A9E7940E97CB65A3CA(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 993
+// Method Definition Index: 995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m7FBA5A97D48628FA2A311CB20FBEC99ED9D00C64 (ArraySegment_1_t3539BBA81BE37AC24D4C74D8981C6A1767705D98* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -21353,8 +21353,8 @@ IL2CPP_EXTERN_C  RuntimeObject* ArraySegment_1_System_Collections_IEnumerable_Ge
 	_returnValue = ArraySegment_1_System_Collections_IEnumerable_GetEnumerator_m7FBA5A97D48628FA2A311CB20FBEC99ED9D00C64(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 994
-// Method Definition Index: 995
+// Method Definition Index: 996
+// Method Definition Index: 997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArraySegment_1__cctor_m44E2FC351E405FA872893BDD296842F728BE2783 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);

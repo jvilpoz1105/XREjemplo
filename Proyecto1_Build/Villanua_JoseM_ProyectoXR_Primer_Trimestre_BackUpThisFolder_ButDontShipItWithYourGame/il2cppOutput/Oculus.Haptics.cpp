@@ -128,8 +128,8 @@ IL2CPP_EXTERN_C String_t* _stringLiteral5E5913967B748938DE32D7D533EE19482E9F7C79
 IL2CPP_EXTERN_C String_t* _stringLiteral6090558BBA9089336EE4CE7BA4F8119EE9F1FF32;
 IL2CPP_EXTERN_C String_t* _stringLiteral73ED92A2DE5120A5716646E377BB552B3B4E51AF;
 IL2CPP_EXTERN_C String_t* _stringLiteral7B5494D220792BB25C094525EA062FEE79F5E744;
+IL2CPP_EXTERN_C String_t* _stringLiteral80979F0BDEC3034FB3C9AC4B0E5ED47309994D77;
 IL2CPP_EXTERN_C String_t* _stringLiteral84497C8131947FFF3677D680B153463DAB1D75C3;
-IL2CPP_EXTERN_C String_t* _stringLiteral862CAA5A6B1F23FA6183446CA0494E235A4CE033;
 IL2CPP_EXTERN_C String_t* _stringLiteral8C84EABDC8C5DCBB394561B34806BB83C6F3CB6A;
 IL2CPP_EXTERN_C String_t* _stringLiteral8EFE9DE97FFEDB6D10D4E81FAEE6E1B0CE6E5B23;
 IL2CPP_EXTERN_C String_t* _stringLiteral918B0990203D286A7F8EE770395A40200E6445B9;
@@ -892,7 +892,7 @@ IL2CPP_EXTERN_C NullBackendStatistics_tA9D80BE0B0B94A4F71E49E617847AFE857B60B8B 
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122479
+// Method Definition Index: 123217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m846785290B51A16B95D7984D6BDE632C80831AC7 (EmbeddedAttribute_t15E3D832FB1C529013CDEADE33EACC810E40A3C6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -909,7 +909,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m846785290B51A16
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122480
+// Method Definition Index: 123218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m91CB202F7D0CA7D926A64738A9BDF4CF55FFC8DE (NullableAttribute_tEB6FE80757DEBC0585270E69A819024A8B77EE49* __this, uint8_t ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -931,7 +931,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m91CB202F7D0CA7D
 		return;
 	}
 }
-// Method Definition Index: 122481
+// Method Definition Index: 123219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m4D524091E067A58EE524E24BD502FE21C9992D2E (NullableAttribute_tEB6FE80757DEBC0585270E69A819024A8B77EE49* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -951,7 +951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m4D524091E067A58
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122482
+// Method Definition Index: 123220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_m397ABF4E6F7E6AE00B8E0881B7FE77299D896662 (NullableContextAttribute_tFB9D240E730D0FCB8680BCEFCBE7D474A04E7756* __this, uint8_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -970,7 +970,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_m397ABF4E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122483
+// Method Definition Index: 123221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClip__ctor_m82784722EE4325DB2708F39771DE4AD9BE65A19A (HapticClip_tF8BCD1E73DCA942D4445DA6E85D0A3492D2799B6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -987,7 +987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClip__ctor_m82784722EE4325DB2708F3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122484
+// Method Definition Index: 123222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer__ctor_m4188F761DB7572E92BB278190FFA1E55BC4E8E9A (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1018,7 +1018,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 122485
+// Method Definition Index: 123223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer__ctor_m693F0978BAEA05D8F38243C88511E1F38AE068DA (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, HapticClip_tF8BCD1E73DCA942D4445DA6E85D0A3492D2799B6* ___0_clip, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1051,7 +1051,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 122486
+// Method Definition Index: 123224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_SetHaptics_mEB2A323D5A08C7FA66741373967E97B178384ECD (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1063,7 +1063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_SetHaptics_mEB2A323D5A0
 		return;
 	}
 }
-// Method Definition Index: 122487
+// Method Definition Index: 123225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Play_mA82A3F90DF9A99942EA2BC41874BAF638E90B644 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, int32_t ___0_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1076,7 +1076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Play_mA82A3F90DF9A99942
 		return;
 	}
 }
-// Method Definition Index: 122488
+// Method Definition Index: 123226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Pause_mA01DF3C9B1177F8D3D51C829304131BA6B7734D5 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1088,7 +1088,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Pause_mA01DF3C9B1177F8D
 		return;
 	}
 }
-// Method Definition Index: 122489
+// Method Definition Index: 123227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Resume_m86AFD0924BC79D3F26E047E86BF0057F951FBA06 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1100,7 +1100,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Resume_m86AFD0924BC79D3
 		return;
 	}
 }
-// Method Definition Index: 122490
+// Method Definition Index: 123228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Stop_m110F3977766D9399363EB9E06982023253AC9B19 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1112,7 +1112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Stop_m110F3977766D93993
 		return;
 	}
 }
-// Method Definition Index: 122491
+// Method Definition Index: 123229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Seek_m7A7898D5B206DB7A2FD89F8B7F0856369DBA1169 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, float ___0_time, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1125,7 +1125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Seek_m7A7898D5B206DB7A2
 		return;
 	}
 }
-// Method Definition Index: 122492
+// Method Definition Index: 123230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HapticClipPlayer_get_isLooping_m1A05073308EA34D9B8F96980993C33BD10A020E3 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1138,7 +1138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HapticClipPlayer_get_isLooping_m1A050733
 		return L_2;
 	}
 }
-// Method Definition Index: 122493
+// Method Definition Index: 123231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_isLooping_mECB0B0F5E896B2C12E00EB4238E1BA821A6535C5 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1151,7 +1151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_isLooping_mECB0B0F5
 		return;
 	}
 }
-// Method Definition Index: 122494
+// Method Definition Index: 123232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticClipPlayer_get_clipDuration_mE79613D19126EE91C25C9EB33ABB0EF5C2D25E53 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1164,7 +1164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticClipPlayer_get_clipDuration_mE796
 		return L_2;
 	}
 }
-// Method Definition Index: 122495
+// Method Definition Index: 123233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticClipPlayer_get_amplitude_mB766CF39B7795BE2942110414EBBC573E559002A (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1177,7 +1177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticClipPlayer_get_amplitude_mB766CF3
 		return L_2;
 	}
 }
-// Method Definition Index: 122496
+// Method Definition Index: 123234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_amplitude_mBDD32378F8338E8611D8D57AF9690129BBEB8CBD (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1190,7 +1190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_amplitude_mBDD32378
 		return;
 	}
 }
-// Method Definition Index: 122497
+// Method Definition Index: 123235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticClipPlayer_get_frequencyShift_m7EFFF9932A3F6C0AAA93DF81FD1A3B19C78514AD (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1203,7 +1203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticClipPlayer_get_frequencyShift_m7E
 		return L_2;
 	}
 }
-// Method Definition Index: 122498
+// Method Definition Index: 123236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_frequencyShift_m1787B7594F4E870727FDB3EEBED1FA5C5DE7EDF0 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1216,7 +1216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_frequencyShift_m178
 		return;
 	}
 }
-// Method Definition Index: 122499
+// Method Definition Index: 123237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HapticClipPlayer_get_priority_m410CA79BEC94A2BC63642D8AF7219FBF27D2F8F7 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1229,7 +1229,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HapticClipPlayer_get_priority_m410CA
 		return L_2;
 	}
 }
-// Method Definition Index: 122500
+// Method Definition Index: 123238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_priority_m5F11CFACD6FF93D5B7628C090613E4143C9BA434 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1242,7 +1242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_priority_m5F11CFACD
 		return;
 	}
 }
-// Method Definition Index: 122501
+// Method Definition Index: 123239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_set_clip_m5FEEDD01AC65B2F8F2483268948F6B331CB144E5 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, HapticClip_tF8BCD1E73DCA942D4445DA6E85D0A3492D2799B6* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1293,7 +1293,7 @@ IL_004a:
 		return;
 	}
 }
-// Method Definition Index: 122502
+// Method Definition Index: 123240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Dispose_m64F1567B14DE1504A97535361A6EA9838266527E (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1311,7 +1311,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Dispose_m64F1567B14DE15
 		return;
 	}
 }
-// Method Definition Index: 122503
+// Method Definition Index: 123241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Dispose_m103399F34EC168C3CBCDF764B6A8C5D1F7D7B621 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1378,7 +1378,7 @@ IL_004c:
 		return;
 	}
 }
-// Method Definition Index: 122504
+// Method Definition Index: 123242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticClipPlayer_Finalize_mD7031A110374CDC34C1017DAA412C34ED0F640E8 (HapticClipPlayer_t52676339D3F2A8BEC736EAE3EB17AEBF18BD3349* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1420,7 +1420,7 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122505
+// Method Definition Index: 123243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Awake_m6465117EFCC0B9447608ED11C85ED226655FE660 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1459,7 +1459,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 122506
+// Method Definition Index: 123244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Play_m956B4DE57D591565B2463988F345AC1DC5F90B64 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1471,7 +1471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Play_m956B4DE57D591565B2463
 		return;
 	}
 }
-// Method Definition Index: 122507
+// Method Definition Index: 123245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Play_m5401D59B099C60845342020BB4BDFA544E3E29B2 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, int32_t ___0_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1485,7 +1485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Play_m5401D59B099C608453420
 		return;
 	}
 }
-// Method Definition Index: 122508
+// Method Definition Index: 123246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Pause_mF8BC67D118FE040CF9F4DD573BB0AC0DDA614FFC (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1496,7 +1496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Pause_mF8BC67D118FE040CF9F4
 		return;
 	}
 }
-// Method Definition Index: 122509
+// Method Definition Index: 123247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Resume_m147623988F05E7EE525542E67997750FC38C08A4 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1507,7 +1507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Resume_m147623988F05E7EE525
 		return;
 	}
 }
-// Method Definition Index: 122510
+// Method Definition Index: 123248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Stop_m608CB4C539166EE5E43FD4C08F80C702428E6C84 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1518,7 +1518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Stop_m608CB4C539166EE5E43FD
 		return;
 	}
 }
-// Method Definition Index: 122511
+// Method Definition Index: 123249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Seek_mD3E8D83D275965F7CA17A5419F2EFEFDC89C1919 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, float ___0_time, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1530,7 +1530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_Seek_mD3E8D83D275965F7CA17A
 		return;
 	}
 }
-// Method Definition Index: 122512
+// Method Definition Index: 123250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_clip_mB025A7A2E2F2FAEC560CCA22D6BAA205B82A5667 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, HapticClip_tF8BCD1E73DCA942D4445DA6E85D0A3492D2799B6* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1556,7 +1556,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 122513
+// Method Definition Index: 123251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticSource_get_clipDuration_m11F9BE3CE19E2932EA56C9BC1AAD385BA14C53FD (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1568,7 +1568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticSource_get_clipDuration_m11F9BE3C
 		return L_1;
 	}
 }
-// Method Definition Index: 122514
+// Method Definition Index: 123252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_controller_mD1B7EB24B979CD4E907700D0F0347F4877ED1061 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1578,7 +1578,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_controller_mD1B7EB24B97
 		return;
 	}
 }
-// Method Definition Index: 122515
+// Method Definition Index: 123253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HapticSource_get_loop_m756C257E8367B4E604006E742FE9DB069DC095DB (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1587,7 +1587,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HapticSource_get_loop_m756C257E8367B4E60
 		return L_0;
 	}
 }
-// Method Definition Index: 122516
+// Method Definition Index: 123254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_loop_mB5FFE9B28B9B6C2D9A5D297414DCFF098024F998 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1601,7 +1601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_loop_mB5FFE9B28B9B6C2D9
 		return;
 	}
 }
-// Method Definition Index: 122517
+// Method Definition Index: 123255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticSource_get_amplitude_mD246CA6689225DAC700A4106997484A6616A0012 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1610,7 +1610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticSource_get_amplitude_mD246CA66892
 		return L_0;
 	}
 }
-// Method Definition Index: 122518
+// Method Definition Index: 123256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_amplitude_mBCE420D4F6DD75EE0E5C053498D33571114AE946 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1624,7 +1624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_amplitude_mBCE420D4F6DD
 		return;
 	}
 }
-// Method Definition Index: 122519
+// Method Definition Index: 123257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticSource_get_frequencyShift_mA129E7CED78D345B0DF79039338BC4B0CF75C3EC (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1633,7 +1633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticSource_get_frequencyShift_mA129E7
 		return L_0;
 	}
 }
-// Method Definition Index: 122520
+// Method Definition Index: 123258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_frequencyShift_m661CEC9502DD87920AF486346640346160544776 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1647,7 +1647,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_frequencyShift_m661CEC9
 		return;
 	}
 }
-// Method Definition Index: 122521
+// Method Definition Index: 123259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HapticSource_get_priority_mDB53C9D0D2071C5BCF6322C51169D90E091E45A7 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1656,7 +1656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HapticSource_get_priority_mDB53C9D0D
 		return L_0;
 	}
 }
-// Method Definition Index: 122522
+// Method Definition Index: 123260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_priority_m8696B89DA1D95F6F3C26AFC9F9B86F2DE553D324 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1670,7 +1670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_set_priority_m8696B89DA1D95
 		return;
 	}
 }
-// Method Definition Index: 122523
+// Method Definition Index: 123261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_SyncSerializedFieldsToPlayer_mCBE0A932E2BB35FA8CBD55E451FA2AC62D631A56 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1706,7 +1706,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 122524
+// Method Definition Index: 123262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_OnBeforeSerialize_m762046708CC41197D7A05FBF55CB1F9CC3963D3C (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1714,7 +1714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_OnBeforeSerialize_m76204670
 		return;
 	}
 }
-// Method Definition Index: 122525
+// Method Definition Index: 123263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_OnAfterDeserialize_m9B3ECBF0A690B9DAA8C46F79B6DECE93D35203B2 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1734,7 +1734,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 122526
+// Method Definition Index: 123264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_OnDestroy_m1F1AE3D877D0198948D5D31F0505FD22E1AF8B95 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1745,7 +1745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource_OnDestroy_m1F1AE3D877D01989
 		return;
 	}
 }
-// Method Definition Index: 122527
+// Method Definition Index: 123265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSource__ctor_m2A59D675541A651C1FFC3520EDA0F18AB884DBB1 (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1772,7 +1772,7 @@ extern "C" void DEFAULT_CALL ReversePInvokeWrapper_Haptics_PlayCallback_m10F45BC
 	Haptics_PlayCallback_m10F45BCB701D1A7630C74C20FE6B27762B51CAA6(___0_context, ___1_controller, ___2_duration, ___3_amplitude, NULL);
 
 }
-// Method Definition Index: 122528
+// Method Definition Index: 123266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* Haptics_get_Instance_m949CEF3AA5651088AC4B3991580137E0EAA1D819 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1836,7 +1836,7 @@ IL_0037:
 		return L_4;
 	}
 }
-// Method Definition Index: 122529
+// Method Definition Index: 123267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_IsSupportedPlatform_mE989441AE7988FC14C425F93EB5421C671CD1EAE (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1844,7 +1844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_IsSupportedPlatform_mE989441AE79
 		return (bool)1;
 	}
 }
-// Method Definition Index: 122530
+// Method Definition Index: 123268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_IsPcmHapticsExtensionEnabled_m456AAA4CA10AD3F4C3139CE9D8ABBCB72DBE50D6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1909,7 +1909,7 @@ IL_0029:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 122531
+// Method Definition Index: 123269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_IsParametricHapticsExtensionEnabled_m43C395E59B230A6D94D5901328A76A5BE4E9C8C3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1974,7 +1974,7 @@ IL_0029:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 122532
+// Method Definition Index: 123270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_PlayCallback_m10F45BCB701D1A7630C74C20FE6B27762B51CAA6 (intptr_t ___0_context, int32_t ___1_controller, float ___2_duration, float ___3_amplitude, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2013,7 +2013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_PlayCallback_m10F45BCB701D1A7630
 		return;
 	}
 }
-// Method Definition Index: 122533
+// Method Definition Index: 123271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics__ctor_mCA04D1429A4B80588E0DD73426AFBA724ED02D62 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2022,7 +2022,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics__ctor_mCA04D1429A4B80588E0DD7342
 		return;
 	}
 }
-// Method Definition Index: 122534
+// Method Definition Index: 123272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_EnsureInitialized_m453DD501A1C2CCEFBAC3C482DA981A6CA7BB14C5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2035,7 +2035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_EnsureInitialized_m453DD501A1C2C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral06A0D1A1C046EF1DB052E4496F5F72F4A1C697EF);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral73ED92A2DE5120A5716646E377BB552B3B4E51AF);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral862CAA5A6B1F23FA6183446CA0494E235A4CE033);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral80979F0BDEC3034FB3C9AC4B0E5ED47309994D77);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9AC36C3A3EC82C292FD998FA2F3C73EFBC571F3A);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCBB7FD88DF5F8E4F3042D43C2F1B84CD5E54070E);
 		s_Il2CppMethodInitialized = true;
@@ -2079,7 +2079,7 @@ IL_0017:
 		String_t* L_3;
 		L_3 = Application_get_unityVersion_m27BB3207901305BD239E1C3A74035E15CF3E5D21(NULL);
 		int32_t L_4;
-		L_4 = Ffi_initialize_with_ovr_plugin_m8BFD1C6814B667739A8C290AB1568123851C2EDD(_stringLiteral9AC36C3A3EC82C292FD998FA2F3C73EFBC571F3A, L_3, _stringLiteral862CAA5A6B1F23FA6183446CA0494E235A4CE033, NULL);
+		L_4 = Ffi_initialize_with_ovr_plugin_m8BFD1C6814B667739A8C290AB1568123851C2EDD(_stringLiteral9AC36C3A3EC82C292FD998FA2F3C73EFBC571F3A, L_3, _stringLiteral80979F0BDEC3034FB3C9AC4B0E5ED47309994D77, NULL);
 		bool L_5;
 		L_5 = Ffi_Succeeded_m3D35795E079B5FFD39520CA36CD1B014FDBBC95A(L_4, NULL);
 		if (!L_5)
@@ -2132,7 +2132,7 @@ IL_0073:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 122535
+// Method Definition Index: 123273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_IsInitialized_mCEF916FF3517461214A33F31975277B972B4E83F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2167,7 +2167,7 @@ IL_001a:
 		return L_2;
 	}
 }
-// Method Definition Index: 122536
+// Method Definition Index: 123274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Haptics_LoadClip_m54049A081F746A3763CB42D2F52CDAD23AD22C01 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, String_t* ___0_clipJson, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2222,7 +2222,7 @@ IL_0043:
 		return L_10;
 	}
 }
-// Method Definition Index: 122537
+// Method Definition Index: 123275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_ReleaseClip_mE39AF4F1F9D98861DD8D52A3229F7D7C2126B648 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_clipId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2235,7 +2235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_ReleaseClip_mE39AF4F1F9D98861DD8
 		return L_2;
 	}
 }
-// Method Definition Index: 122538
+// Method Definition Index: 123276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Haptics_CreateHapticPlayer_m374745852A7595D4A5D806266091E79D05A9B31B (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2248,7 +2248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Haptics_CreateHapticPlayer_m374745852
 		return L_1;
 	}
 }
-// Method Definition Index: 122539
+// Method Definition Index: 123277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_SetHapticPlayerClip_m643CC294D63CAA98607FD05CFA079F37ED52C7C5 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, int32_t ___1_clipId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2300,7 +2300,7 @@ IL_0029:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Haptics_SetHapticPlayerClip_m643CC294D63CAA98607FD05CFA079F37ED52C7C5_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 122540
+// Method Definition Index: 123278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_PlayHapticPlayer_m09C54A8609C5015226B866AFFF00C3C850DB39D0 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, int32_t ___1_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2357,7 +2357,7 @@ IL_0045:
 		return;
 	}
 }
-// Method Definition Index: 122541
+// Method Definition Index: 123279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_PauseHapticPlayer_m4C6F6D59FCCD3F3EEFD58AEAC4523A1B045C11AB (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2408,7 +2408,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 122542
+// Method Definition Index: 123280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_ResumeHapticPlayer_m528B80E5920F1A1144B9D5295F52698BA0C68318 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2459,7 +2459,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 122543
+// Method Definition Index: 123281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_StopHapticPlayer_m1D5D3DFED2F23066B554A3112EA06BDDA9A09A8A (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2510,7 +2510,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 122544
+// Method Definition Index: 123282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_SeekPlaybackPositionHapticPlayer_m56C12D9A573A18C424FC3E237B7DDCF72A686045 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, float ___1_time, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2586,7 +2586,7 @@ IL_0069:
 		return;
 	}
 }
-// Method Definition Index: 122545
+// Method Definition Index: 123283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Haptics_GetClipDuration_m31FB3F9E1E4B4653882CA7BBCF86D15A06E99B57 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_clipId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2618,7 +2618,7 @@ IL_0028:
 		return L_7;
 	}
 }
-// Method Definition Index: 122546
+// Method Definition Index: 123284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_LoopHapticPlayer_mBC279B5EB8B8A2C62EFABE9FEAD98EB6B4ECEF87 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, bool ___1_enabled, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2648,7 +2648,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 122547
+// Method Definition Index: 123285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_IsHapticPlayerLooping_mA0F77C65965D3F55CE7A9BA546DA3207C5F6F083 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2680,7 +2680,7 @@ IL_0024:
 		return L_7;
 	}
 }
-// Method Definition Index: 122548
+// Method Definition Index: 123286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_SetAmplitudeHapticPlayer_m70DFCC032F33AA7770655BE6ACD8B0AD34AD380F (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, float ___1_amplitude, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2737,7 +2737,7 @@ IL_004e:
 		return;
 	}
 }
-// Method Definition Index: 122549
+// Method Definition Index: 123287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Haptics_GetAmplitudeHapticPlayer_m6D102D78290F90DEA9E1F2F52CAECB7118E6596D (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2769,7 +2769,7 @@ IL_0028:
 		return L_7;
 	}
 }
-// Method Definition Index: 122550
+// Method Definition Index: 123288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_SetFrequencyShiftHapticPlayer_mA5AAD8C61FBC737A15D31ED84F48E82B8641394F (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, float ___1_amount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2826,7 +2826,7 @@ IL_004e:
 		return;
 	}
 }
-// Method Definition Index: 122551
+// Method Definition Index: 123289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Haptics_GetFrequencyShiftHapticPlayer_m5EE5EA1188D9A3969DDF1E380143ABA3F03717E6 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2858,7 +2858,7 @@ IL_0028:
 		return L_7;
 	}
 }
-// Method Definition Index: 122552
+// Method Definition Index: 123290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Haptics_MapPriority_m80CA55BA26A7A593FFDEBC38F02B3661E27C9E39 (uint32_t ___0_input, int32_t ___1_inMin, int32_t ___2_inMax, int32_t ___3_outMin, int32_t ___4_outMax, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2922,7 +2922,7 @@ IL_0037:
 		return L_17;
 	}
 }
-// Method Definition Index: 122553
+// Method Definition Index: 123291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_SetPriorityHapticPlayer_m69E030091657A6E735B25266AA3C4CDD02663155 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, uint32_t ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2981,7 +2981,7 @@ IL_005f:
 		return;
 	}
 }
-// Method Definition Index: 122554
+// Method Definition Index: 123292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Haptics_GetPriorityHapticPlayer_m5EF6730C12A9D953503841B93ACE2636485C281B (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3015,7 +3015,7 @@ IL_0028:
 		return L_8;
 	}
 }
-// Method Definition Index: 122555
+// Method Definition Index: 123293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_ReleaseHapticPlayer_m1C26DA3CC267E4E848396142B385333690851DFA (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3028,7 +3028,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptics_ReleaseHapticPlayer_m1C26DA3CC26
 		return L_2;
 	}
 }
-// Method Definition Index: 122556
+// Method Definition Index: 123294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_Dispose_mB478AF6745C494BF898DCFBA07E593635F9FBAAB (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3046,7 +3046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_Dispose_mB478AF6745C494BF898DCFB
 		return;
 	}
 }
-// Method Definition Index: 122557
+// Method Definition Index: 123295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_Dispose_mBAEDAD8983477AF45F2220F400359308F716A3FD (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3104,7 +3104,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 122558
+// Method Definition Index: 123296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptics_Finalize_m14EE5995B6A80D742E41687DC0A592A5A7195022 (Haptics_t93216D86CF0A99726A61DDED24C12CAFBACE5F7B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3146,7 +3146,7 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122559
+// Method Definition Index: 123297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_m4DA0094C4D51982AA8E2CAD702CF054C07E51F0F (U3CU3Ec__DisplayClass8_0_tABB807C21F2D171D74CFE98C153C7D3CA2662E76* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3155,7 +3155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_m4DA0094C
 		return;
 	}
 }
-// Method Definition Index: 122560
+// Method Definition Index: 123298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0_U3CPlayCallbackU3Eb__0_m5298DF8ED015D049E69C6045E8A49C7A680A7BEA (U3CU3Ec__DisplayClass8_0_tABB807C21F2D171D74CFE98C153C7D3CA2662E76* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3214,7 +3214,7 @@ IL_002c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122561
+// Method Definition Index: 123299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Ffi_Succeeded_m3D35795E079B5FFD39520CA36CD1B014FDBBC95A (int32_t ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3223,7 +3223,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Ffi_Succeeded_m3D35795E079B5FFD39520CA36
 		return (bool)((((int32_t)((((int32_t)L_0) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 122562
+// Method Definition Index: 123300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Ffi_Failed_m138D9682F7AC5170D30219D4133E3486226825D9 (int32_t ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3232,7 +3232,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Ffi_Failed_m138D9682F7AC5170D30219D4133E
 		return (bool)((((int32_t)L_0) < ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 122563
+// Method Definition Index: 123301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SdkVersion_t3EDA1C49C0467C87C9FE52A880868F3929C469E4 Ffi_version_mC89476D30DF9B924B50973A4B55387033CB17DA8 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3255,7 +3255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SdkVersion_t3EDA1C49C0467C87C9FE52A880868F392
 
 	return returnValue;
 }
-// Method Definition Index: 122564
+// Method Definition Index: 123302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_logging_m738B61AEC03BD950EE2F285F00D3EBF085285EEA (LogCallback_tC3360390D1AED72654AB43E4E16F21D6769421A9* ___0_logCallback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3281,7 +3281,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_logging_m738B61AEC03BD
 
 	return returnValue;
 }
-// Method Definition Index: 122565
+// Method Definition Index: 123303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_callback_backend_mD05EBAF82E0EE2CEA96D7D1FAEA38EBF9518592E (intptr_t ___0_context, HapticsSdkPlayCallback_tBB29462E51884A8A61DC794D6EB924BF001495F0* ___1_playCallback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3307,7 +3307,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_callback_backend_
 
 	return returnValue;
 }
-// Method Definition Index: 122566
+// Method Definition Index: 123304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_ovr_plugin_bytes_m340A4181853D05B77E140D7EFB8F36C524650798 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_game_engine_name, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_game_engine_version, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_game_engine_haptics_sdk_version, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3348,7 +3348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_ovr_plugin_bytes_
 
 	return returnValue;
 }
-// Method Definition Index: 122567
+// Method Definition Index: 123305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_ovr_plugin_m8BFD1C6814B667739A8C290AB1568123851C2EDD (String_t* ___0_game_engine_name, String_t* ___1_game_engine_version, String_t* ___2_game_engine_haptics_sdk_version, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3394,7 +3394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_ovr_plugin_m8BFD1
 		return L_14;
 	}
 }
-// Method Definition Index: 122568
+// Method Definition Index: 123306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_null_backend_m9B606D02A5775D15C915E8AA90EF4AAEEC159E23 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3417,7 +3417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialize_with_null_backend_m9B6
 
 	return returnValue;
 }
-// Method Definition Index: 122569
+// Method Definition Index: 123307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_uninitialize_m8F8FA499B3AB84F619031D11345EE0CF2E0FA341 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3440,7 +3440,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_uninitialize_m8F8FA499B3AB84F6190
 
 	return returnValue;
 }
-// Method Definition Index: 122570
+// Method Definition Index: 123308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialized_m1CC406D747E92D5709668D522D6F63460515F644 (bool* ___0_initialized, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3470,7 +3470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_initialized_m1CC406D747E92D570966
 
 	return returnValue;
 }
-// Method Definition Index: 122571
+// Method Definition Index: 123309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Ffi_haptics_sdk_error_message_mB45F09FF8B444366A13A989B186BD0F409AAB291 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3493,7 +3493,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Ffi_haptics_sdk_error_message_mB45F0
 
 	return returnValue;
 }
-// Method Definition Index: 122572
+// Method Definition Index: 123310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_haptics_sdk_error_message_length_m6D23D06BAA8AC026ECBA1B91C163129F501FE9C7 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3516,7 +3516,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_haptics_sdk_error_message_length_
 
 	return returnValue;
 }
-// Method Definition Index: 122573
+// Method Definition Index: 123311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Ffi_error_message_mE7436E5D1347F84D279AFCB272ADD62B11CE958B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3573,7 +3573,7 @@ IL_001d:
 		return L_11;
 	}
 }
-// Method Definition Index: 122574
+// Method Definition Index: 123312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_set_suspended_mD2472ABC7628295636AABFD1F69F3189F48470DC (bool ___0_suspended, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3596,7 +3596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_set_suspended_mD2472ABC7628295636
 
 	return returnValue;
 }
-// Method Definition Index: 122575
+// Method Definition Index: 123313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_load_clip_bytes_m136A0628B3B368736330BCF6066B666AD95E9956 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, uint32_t ___1_data_length, int32_t* ___2_clip_id_out, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3625,7 +3625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_load_clip_bytes_m136A0628B3B36873
 
 	return returnValue;
 }
-// Method Definition Index: 122576
+// Method Definition Index: 123314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_load_clip_m0A8CA21D26C18ACEAEB6E98AF90B986D3EDAEA27 (String_t* ___0_data, int32_t* ___1_clip_id_out, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3645,7 +3645,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_load_clip_m0A8CA21D26C18ACEAEB6E9
 		return L_6;
 	}
 }
-// Method Definition Index: 122577
+// Method Definition Index: 123315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_clip_duration_m50D6BA2B16744FD0C94C6929515F3E1A48970D19 (int32_t ___0_clipId, float* ___1_clip_duration, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3668,7 +3668,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_clip_duration_m50D6BA2B16744FD0C9
 
 	return returnValue;
 }
-// Method Definition Index: 122578
+// Method Definition Index: 123316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_release_clip_m1F55F9AA42C08A8A400F1E37BBFE529D3E1D423D (int32_t ___0_clipId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3691,7 +3691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_release_clip_m1F55F9AA42C08A8A400
 
 	return returnValue;
 }
-// Method Definition Index: 122579
+// Method Definition Index: 123317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_create_player_mA198510B52B6A13080709F3346E5C4AF6F424FB6 (int32_t* ___0_player_id, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3714,7 +3714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_create_player_mA198510B52B6A13080
 
 	return returnValue;
 }
-// Method Definition Index: 122580
+// Method Definition Index: 123318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_release_player_mE812421B5C4323752D07B7D6B450E01EE82D48BB (int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3737,7 +3737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_release_player_mE812421B5C4323752
 
 	return returnValue;
 }
-// Method Definition Index: 122581
+// Method Definition Index: 123319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_clip_m005CB0492F282770FD86BBBD1D591F1FBB519560 (int32_t ___0_playerId, int32_t ___1_clipId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3760,7 +3760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_clip_m005CB0492F282770
 
 	return returnValue;
 }
-// Method Definition Index: 122582
+// Method Definition Index: 123320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_play_m87ED44E61359B65898E04D4FF7BD9E2EEF2E8CB5 (int32_t ___0_playerId, int32_t ___1_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3783,7 +3783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_play_m87ED44E61359B65898E0
 
 	return returnValue;
 }
-// Method Definition Index: 122583
+// Method Definition Index: 123321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_pause_m0D31CFDA567EC077E0D24264693FB9EDDFD8F263 (int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3806,7 +3806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_pause_m0D31CFDA567EC077E0D
 
 	return returnValue;
 }
-// Method Definition Index: 122584
+// Method Definition Index: 123322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_resume_m2F86F59D490DB7EB23E64D0294BA7BFED85391B8 (int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3829,7 +3829,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_resume_m2F86F59D490DB7EB23
 
 	return returnValue;
 }
-// Method Definition Index: 122585
+// Method Definition Index: 123323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_stop_mB800605B505237A9AA6C4AF58938E3C955D97BA9 (int32_t ___0_playerId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3852,7 +3852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_stop_mB800605B505237A9AA6C
 
 	return returnValue;
 }
-// Method Definition Index: 122586
+// Method Definition Index: 123324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_seek_m32C6C5B73D91454CF97917F2EDA6FF3CB5491CF4 (int32_t ___0_playerId, float ___1_time, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3875,7 +3875,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_seek_m32C6C5B73D91454CF979
 
 	return returnValue;
 }
-// Method Definition Index: 122587
+// Method Definition Index: 123325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_amplitude_m8927BB38E187D9C3000D33775A5D68BC50F6F134 (int32_t ___0_playerId, float ___1_amplitude, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3898,7 +3898,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_amplitude_m8927BB38E18
 
 	return returnValue;
 }
-// Method Definition Index: 122588
+// Method Definition Index: 123326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_amplitude_m6778DB536011A1987D4257318EF2D19A9BCE1A38 (int32_t ___0_playerId, float* ___1_amplitude, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3921,7 +3921,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_amplitude_m6778DB536011A19
 
 	return returnValue;
 }
-// Method Definition Index: 122589
+// Method Definition Index: 123327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_frequency_shift_mE4E119A3B4D102AE1DCB59A38247667671F67E78 (int32_t ___0_playerId, float ___1_amount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3944,7 +3944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_frequency_shift_mE4E11
 
 	return returnValue;
 }
-// Method Definition Index: 122590
+// Method Definition Index: 123328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_frequency_shift_mCD67ED1C878D129614A06A2224C95658CB169772 (int32_t ___0_playerId, float* ___1_frequency_shift, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3967,7 +3967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_frequency_shift_mCD67ED1C8
 
 	return returnValue;
 }
-// Method Definition Index: 122591
+// Method Definition Index: 123329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_looping_enabled_m45DA05ED6870DC60E6D6C2C0FBBD988BC4FE6EE4 (int32_t ___0_playerId, bool ___1_enabled, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3990,7 +3990,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_looping_enabled_m45DA0
 
 	return returnValue;
 }
-// Method Definition Index: 122592
+// Method Definition Index: 123330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_looping_enabled_mE44A1759E019A81F4BD6F4FA30C294D5FFF6D52B (int32_t ___0_playerId, bool* ___1_looping_enabled, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4020,7 +4020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_looping_enabled_mE44A1759E
 
 	return returnValue;
 }
-// Method Definition Index: 122593
+// Method Definition Index: 123331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_priority_m8662BABFF2743F5469F5B25FAB0433CF75A2B578 (int32_t ___0_playerId, uint32_t ___1_priority, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4043,7 +4043,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_set_priority_m8662BABFF274
 
 	return returnValue;
 }
-// Method Definition Index: 122594
+// Method Definition Index: 123332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_priority_m67ED0B06AB504A4A776DEAE5CD2E944503FDEA4A (int32_t ___0_playerId, uint32_t* ___1_priority, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4066,7 +4066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Ffi_player_priority_m67ED0B06AB504A4A
 
 	return returnValue;
 }
-// Method Definition Index: 122595
+// Method Definition Index: 123333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NullBackendStatistics_tA9D80BE0B0B94A4F71E49E617847AFE857B60B8B Ffi_get_null_backend_statistics_m7575A1CB5327AF8C6EB3017B6006A6F835BC153F (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4089,7 +4089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NullBackendStatistics_tA9D80BE0B0B94A4F71E49E
 
 	return returnValue;
 }
-// Method Definition Index: 122596
+// Method Definition Index: 123334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ffi__ctor_m5CD5F3CA5F939EA057D32A66890BB347247AC6A7 (Ffi_t3C26DF6FAD220F7904F62724A5CD7CF5BFA52F6E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4167,7 +4167,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_LogCallback_tC3360390D1AED72654AB43
 	____1_message_marshaled = NULL;
 
 }
-// Method Definition Index: 122597
+// Method Definition Index: 123335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogCallback__ctor_m762104C08273E6BEDF0B2C7DA67D42CBE49111A6 (LogCallback_tC3360390D1AED72654AB43E4E16F21D6769421A9* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4202,14 +4202,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogCallback__ctor_m762104C08273E6BEDF0B2
 	}
 	__this->___extra_arg = (intptr_t)LogCallback_Invoke_m281E60B6A83CF7B96C39BD47F29E15A09F85FA0A_Multicast;
 }
-// Method Definition Index: 122598
+// Method Definition Index: 123336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogCallback_Invoke_m281E60B6A83CF7B96C39BD47F29E15A09F85FA0A (LogCallback_tC3360390D1AED72654AB43E4E16F21D6769421A9* __this, int32_t ___0_level, String_t* ___1_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_level, ___1_message, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 122599
+// Method Definition Index: 123337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LogCallback_BeginInvoke_mFF7D4B997B8BD73D12D3C8A8555300ED96D532CE (LogCallback_tC3360390D1AED72654AB43E4E16F21D6769421A9* __this, int32_t ___0_level, String_t* ___1_message, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4224,7 +4224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LogCallback_BeginInvoke_mFF7D4
 	__d_args[1] = ___1_message;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 122600
+// Method Definition Index: 123338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogCallback_EndInvoke_mEAABB66A7935842CC300750C23AACDB798AE3936 (LogCallback_tC3360390D1AED72654AB43E4E16F21D6769421A9* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4261,7 +4261,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_HapticsSdkPlayCallback_tBB29462E518
 	il2cppPInvokeFunc(___0_context, ___1_controller, ___2_duration, ___3_amplitude);
 
 }
-// Method Definition Index: 122601
+// Method Definition Index: 123339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticsSdkPlayCallback__ctor_m398A5E9E506D8390CE53124FF94BC12290BD6B31 (HapticsSdkPlayCallback_tBB29462E51884A8A61DC794D6EB924BF001495F0* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4296,14 +4296,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticsSdkPlayCallback__ctor_m398A5E9E50
 	}
 	__this->___extra_arg = (intptr_t)HapticsSdkPlayCallback_Invoke_mB1801098492D1F055B2F1883F5605055DF6428E8_Multicast;
 }
-// Method Definition Index: 122602
+// Method Definition Index: 123340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticsSdkPlayCallback_Invoke_mB1801098492D1F055B2F1883F5605055DF6428E8 (HapticsSdkPlayCallback_tBB29462E51884A8A61DC794D6EB924BF001495F0* __this, intptr_t ___0_context, int32_t ___1_controller, float ___2_duration, float ___3_amplitude, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, int32_t, float, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_context, ___1_controller, ___2_duration, ___3_amplitude, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 122603
+// Method Definition Index: 123341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HapticsSdkPlayCallback_BeginInvoke_mFC39F44D763582C5DF1B21FFB977415C10241B82 (HapticsSdkPlayCallback_tBB29462E51884A8A61DC794D6EB924BF001495F0* __this, intptr_t ___0_context, int32_t ___1_controller, float ___2_duration, float ___3_amplitude, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___4_callback, RuntimeObject* ___5_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4320,7 +4320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HapticsSdkPlayCallback_BeginIn
 	__d_args[3] = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &___3_amplitude);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___4_callback, (RuntimeObject*)___5_object);
 }
-// Method Definition Index: 122604
+// Method Definition Index: 123342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticsSdkPlayCallback_EndInvoke_m7D195F57AA4B5EBFC2B7BB49CCD78F6F7276452D (HapticsSdkPlayCallback_tBB29462E51884A8A61DC794D6EB924BF001495F0* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4350,7 +4350,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticsSdkPlayCallback_EndInvoke_m7D195F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 122605
+// Method Definition Index: 123343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Utils_ControllerToFfiController_m7E60238B99E66560778893A3A0D3CDB2B03C992F (int32_t ___0_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4413,7 +4413,7 @@ IL_0036:
 		return L_6;
 	}
 }
-// Method Definition Index: 122606
+// Method Definition Index: 123344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Utils_Map_mDBB91EA6E5E72CAB487CB20C52182819239008FF (int32_t ___0_input, int32_t ___1_inMin, int32_t ___2_inMax, int32_t ___3_outMin, int32_t ___4_outMax, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4437,7 +4437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Utils_Map_mDBB91EA6E5E72CAB487CB20C5218
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 122514
+// Method Definition Index: 123252
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HapticSource_set_controller_mD1B7EB24B979CD4E907700D0F0347F4877ED1061_inline (HapticSource_t537CDA65AEE32CF5B92E4A22ED2907A2E9EF0B16* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4447,7 +4447,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HapticSource_set_controller_
 		return;
 	}
 }
-// Method Definition Index: 4030
+// Method Definition Index: 4039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

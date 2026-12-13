@@ -60,7 +60,8 @@ extern void FovSimulator_RefreshAutoIpdIfNeeded_mAF0047167D0A00D303EBDBF0391C864
 extern void FovSimulator_AttachOverlayToCamera_mF5005D2C63D3E965D5012F312E688BCC883721E1 (void);
 extern void FovSimulator_ResolveIpdMeters_m5DF20354FEE708999B6B8E24BB79AEB1E22DAD13 (void);
 extern void FovSimulator_ApplyMaskParameters_m925245E1B0375CEBD5A68E86C9721473B521CB55 (void);
-extern void FovSimulator_CreateBounds_m2F91B3D57F2A8AFEA769D0FA9CAD3EF8C37E99EA (void);
+extern void FovSimulator_CreateBounds_m447A39C2FB3448C684F608BEE005931E5EB0E15A (void);
+extern void FovSimulator_get_UsesStereoOverlay_m404CEA2F8B998F6FCEF79E837DBA01916F027005 (void);
 extern void FovSimulator_AddDefaultOuterFrameThickness_mF4201AF38C493DA0B93EEC259AE7AE55748E5565 (void);
 extern void FovSimulator_ClampHalfAngle_mEAC1AD7FF704E847E0AFA4D344C99D1191A0CA03 (void);
 extern void FovSimulator_ThrowIfNaN_m6DD774F25DB6C2256247FFA361E0115680C6AA4D (void);
@@ -96,7 +97,7 @@ extern void FovSimulatorLoader_TryDeactivate_mC38E8085B7022015B2A8B0FFCF01BE2DCB
 extern void FovSimulatorLoader_ScheduleDestroy_m33F8ED1EE4A3502CB4C9F9E0F58E5745F1A1BFFE (void);
 extern void FovSimulatorLoader_DestroyCreatedSimulator_m0AF9DA99AFD123FC7431147E3A2D9B74D8CBB647 (void);
 extern void FovSimulatorLoader_DestroyInCurrentMode_m7AC4240FB74216E45BCFE43F561DD461649342D9 (void);
-static Il2CppMethodPointer s_methodPointers[90] = 
+static Il2CppMethodPointer s_methodPointers[91] = 
 {
 	FovSimulator_get_OverlayActive_m677E5D8F1033209F47E409B202362FB0241419A9,
 	FovSimulator_set_OverlayActive_mC1D03D135C88A955F89303CF11E7B63B835CB553,
@@ -152,7 +153,8 @@ static Il2CppMethodPointer s_methodPointers[90] =
 	FovSimulator_AttachOverlayToCamera_mF5005D2C63D3E965D5012F312E688BCC883721E1,
 	FovSimulator_ResolveIpdMeters_m5DF20354FEE708999B6B8E24BB79AEB1E22DAD13,
 	FovSimulator_ApplyMaskParameters_m925245E1B0375CEBD5A68E86C9721473B521CB55,
-	FovSimulator_CreateBounds_m2F91B3D57F2A8AFEA769D0FA9CAD3EF8C37E99EA,
+	FovSimulator_CreateBounds_m447A39C2FB3448C684F608BEE005931E5EB0E15A,
+	FovSimulator_get_UsesStereoOverlay_m404CEA2F8B998F6FCEF79E837DBA01916F027005,
 	FovSimulator_AddDefaultOuterFrameThickness_mF4201AF38C493DA0B93EEC259AE7AE55748E5565,
 	FovSimulator_ClampHalfAngle_mEAC1AD7FF704E847E0AFA4D344C99D1191A0CA03,
 	FovSimulator_ThrowIfNaN_m6DD774F25DB6C2256247FFA361E0115680C6AA4D,
@@ -193,7 +195,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Meta_XR_FovSimulator_CodeGenModule;
 const Il2CppCodeGenModule g_Meta_XR_FovSimulator_CodeGenModule = 
 {
 	"Meta.XR.FovSimulator.dll",
-	90,
+	91,
 	s_methodPointers,
 	0,
 	NULL,
