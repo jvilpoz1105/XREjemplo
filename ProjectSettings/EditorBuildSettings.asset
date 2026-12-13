@@ -8,12 +8,15 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
-    path: Assets/Scenes/InteractionScene.unity
+  - enabled: 0
+    path: Assets/Scenes/Ejemplos/InteractionScene.unity
     guid: 1ca512c0f32689a4fb93ab5ea4cc66c2
-  - enabled: 1
-    path: Assets/Scenes/SkyBoxScene.unity
+  - enabled: 0
+    path: Assets/Scenes/Ejemplos/SkyBoxScene.unity
     guid: 6387567ff382e3b46bbfd222a970d1c4
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 4723140fd52f7f44f8e0f06acc238a9e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: be72cf6b3d2c13a449ade7c4adae6826, type: 2}
